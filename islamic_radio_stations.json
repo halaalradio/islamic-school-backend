@@ -1,16 +1,4 @@
 {
-  "id": "halaal_radio_ethiopia_oromia_adama",
-  "name": "Halaal Radio FM",
-  "country": "Ethiopia",
-  "region": "Oromia",
-  "city": "Adama",
-  "language": "Afaan Oromoo",
-  "category": "Islamic Radio",
-  "founder": "Ustaaz Gammachuu Mohammad",
-  "streamUrl": "https://stream.zeno.fm/rqx24qj7offvv",
-  "description": "Halaal Radio FM is an Afaan Oromoo Islamic radio station established by Ustaaz Gammachuu Mohammad in Adama, Oromia, Ethiopia."
-}
-{
   "status": "success",
   "version": "2.0.0",
   "baseUrl": "https://raw.githubusercontent.com/uthumany/radio-api/main/client/public/api/v2",
