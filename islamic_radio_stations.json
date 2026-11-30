@@ -1,0 +1,210 @@
+[
+  {
+    "name": "Saudi Quran Radio",
+    "country": "Saudi Arabia",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Holy Quran Radio Cairo",
+    "country": "Egypt",
+    "url": "https://nuralquran.net/radio",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Sharjah Quran Radio",
+    "country": "United Arab Emirates",
+    "url": "https://nuralquran.net/radio",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Bahrain Quran Radio",
+    "country": "Bahrain",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Jordan Quran Radio",
+    "country": "Jordan",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Algerian Quran Radio",
+    "country": "Algeria",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Sout-ul-Quran",
+    "country": "Pakistan",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Oman Quran Radio",
+    "country": "Oman",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Quran Radio 93.3",
+    "country": "Lebanon",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Irtiqaa Way Quran",
+    "country": "Lebanon",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Nablus Quran Radio",
+    "country": "Palestine",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Almunir Radio Benghazi",
+    "country": "Libya",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Almunir Radio Tripoli",
+    "country": "Libya",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "PeaceRadio Quran Kerala",
+    "country": "India",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Radio Sayang Quran",
+    "country": "Indonesia",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Al Husnaa Quran Radio",
+    "country": "South Africa",
+    "url": "https://sadaa.app/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Alseraj Radio Islam",
+    "country": "Iraq",
+    "url": "https://alserajradio.com/",
+    "category": "Islam",
+    "url_type": "website",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Darusalam Radio",
+    "country": "Iraq",
+    "url": "https://darusalamradio.net/",
+    "category": "Islam",
+    "url_type": "website",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Diyanet Quran Radio",
+    "country": "Türkiye",
+    "url": "https://worldradio.io/genre/islamic/",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Radio Sunna",
+    "country": "Saudi Arabia",
+    "url": "https://islamic.app/listen/radio",
+    "category": "Sunnah",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Quran Radio From Sharjah",
+    "country": "United Arab Emirates",
+    "url": "https://nuralquran.net/radio",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Ayat Al Quran Radio",
+    "country": "Lebanon",
+    "url": "https://nuralquran.net/radio",
+    "category": "Quran",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Radio Zitouna",
+    "country": "Tunisia",
+    "url": "https://nuralquran.net/radio",
+    "category": "Islam",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Iran Radio English",
+    "country": "Iran",
+    "url": "https://tunewide.com/genres/islam/",
+    "category": "Islam",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Radio Orient",
+    "country": "France",
+    "url": "https://worldradio.io/genre/islam/",
+    "category": "Islam",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  },
+  {
+    "name": "Gozyaşı FM",
+    "country": "Türkiye",
+    "url": "https://worldradio.io/genre/islamic/",
+    "category": "Islam",
+    "url_type": "directory",
+    "verified_direct_stream": false
+  }
+]
