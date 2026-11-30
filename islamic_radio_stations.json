@@ -1,210 +1,3727 @@
-[
-  {
-    "name": "Saudi Quran Radio",
-    "country": "Saudi Arabia",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Holy Quran Radio Cairo",
-    "country": "Egypt",
-    "url": "https://nuralquran.net/radio",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Sharjah Quran Radio",
-    "country": "United Arab Emirates",
-    "url": "https://nuralquran.net/radio",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Bahrain Quran Radio",
-    "country": "Bahrain",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Jordan Quran Radio",
-    "country": "Jordan",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Algerian Quran Radio",
-    "country": "Algeria",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Sout-ul-Quran",
-    "country": "Pakistan",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Oman Quran Radio",
-    "country": "Oman",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Quran Radio 93.3",
-    "country": "Lebanon",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Irtiqaa Way Quran",
-    "country": "Lebanon",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Nablus Quran Radio",
-    "country": "Palestine",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Almunir Radio Benghazi",
-    "country": "Libya",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Almunir Radio Tripoli",
-    "country": "Libya",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "PeaceRadio Quran Kerala",
-    "country": "India",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Radio Sayang Quran",
-    "country": "Indonesia",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Al Husnaa Quran Radio",
-    "country": "South Africa",
-    "url": "https://sadaa.app/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Alseraj Radio Islam",
-    "country": "Iraq",
-    "url": "https://alserajradio.com/",
-    "category": "Islam",
-    "url_type": "website",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Darusalam Radio",
-    "country": "Iraq",
-    "url": "https://darusalamradio.net/",
-    "category": "Islam",
-    "url_type": "website",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Diyanet Quran Radio",
-    "country": "Türkiye",
-    "url": "https://worldradio.io/genre/islamic/",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Radio Sunna",
-    "country": "Saudi Arabia",
-    "url": "https://islamic.app/listen/radio",
-    "category": "Sunnah",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Quran Radio From Sharjah",
-    "country": "United Arab Emirates",
-    "url": "https://nuralquran.net/radio",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Ayat Al Quran Radio",
-    "country": "Lebanon",
-    "url": "https://nuralquran.net/radio",
-    "category": "Quran",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Radio Zitouna",
-    "country": "Tunisia",
-    "url": "https://nuralquran.net/radio",
-    "category": "Islam",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Iran Radio English",
-    "country": "Iran",
-    "url": "https://tunewide.com/genres/islam/",
-    "category": "Islam",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Radio Orient",
-    "country": "France",
-    "url": "https://worldradio.io/genre/islam/",
-    "category": "Islam",
-    "url_type": "directory",
-    "verified_direct_stream": false
-  },
-  {
-    "name": "Gozyaşı FM",
-    "country": "Türkiye",
-    "url": "https://worldradio.io/genre/islamic/",
-    "category": "Islam",
-    "url_type": "directory",
-    "verified_direct_stream": false
+{
+  "status": "success",
+  "version": "2.0.0",
+  "timestamp": "2026-03-04T23:13:09.657078Z",
+  "total": 192,
+  "stations": [
+    {
+      "id": 1,
+      "name": "Holy Quran Radio Cairo",
+      "nameAr": "إذاعة القرآن الكريم من القاهرة",
+      "description": "Live Quran recitations from Cairo, Egypt",
+      "country": "Egypt",
+      "language": "Arabic",
+      "genre": [
+        "Quran",
+        "Islamic",
+        "Religious"
+      ],
+      "streamUrl": "https://stream.radiojar.com/8s5u5tpdtwzuv",
+      "streamFormat": "mp3",
+      "bitrate": "128",
+      "website": "https://www.holyquranradio.com",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094204/radio_stations_v2/radio_station_001.jpg",
+      "frequency": "FM 96.1"
+    },
+    {
+      "id": 2,
+      "name": "Quran Radio Tafsir",
+      "nameAr": "إذاعة القرآن الكريم - التفسير",
+      "description": "Quran recitations with tafsir (interpretation)",
+      "country": "Multiple",
+      "language": "Arabic",
+      "genre": [
+        "Quran",
+        "Tafsir",
+        "Islamic",
+        "Religious Talk"
+      ],
+      "streamUrl": "http://66.45.232.131:9992",
+      "streamFormat": "unknown",
+      "website": "https://quranradiotafsir.com",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094205/radio_stations_v2/radio_station_002.jpg",
+      "frequency": "FM 96.2"
+    },
+    {
+      "id": 3,
+      "name": "Islam2Day Radio Channel 1",
+      "nameAr": "إذاعة إسلام توداي - القناة الأولى",
+      "description": "Quran recitations and Islamic content",
+      "country": "Egypt",
+      "language": "Arabic",
+      "genre": [
+        "Quran",
+        "Islamic",
+        "Recitations"
+      ],
+      "streamUrl": "http://islam2day.tv:3000",
+      "streamFormat": "unknown",
+      "website": "http://www.islam2day.tv",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094206/radio_stations_v2/radio_station_003.jpg",
+      "frequency": "FM 96.3"
+    },
+    {
+      "id": 4,
+      "name": "VosCast Station",
+      "description": "Islamic audio content via VosCast platform",
+      "country": "Multiple",
+      "language": "Arabic",
+      "genre": [
+        "Islamic",
+        "Audio"
+      ],
+      "streamUrl": "http://station.voscast.com/5a1b3c82d8b3f/",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094207/radio_stations_v2/radio_station_004.jpg",
+      "frequency": "FM 96.4"
+    },
+    {
+      "id": 5,
+      "name": "FM- Ibrahim Al-Akhdar",
+      "nameAr": "إذاعة إبراهيم الأخضر",
+      "streamUrl": "https://backup.qurango.net/radio/ibrahim_alakdar",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094208/radio_stations_v2/radio_station_005.jpg",
+      "description": "Listen to serene Quran recitation by Ibrahim Al-Akhdar in high-quality streaming audio for daily reflection and worship.",
+      "frequency": "FM 96.5"
+    },
+    {
+      "id": 6,
+      "name": "FM- Abu Bakr Al-Shatri",
+      "nameAr": "إذاعة شيخ أبو بكر الشاطري",
+      "streamUrl": "https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094208/radio_stations_v2/radio_station_006.jpg",
+      "description": "Stream beautiful Quran recitation by Sheikh Abu Bakr Al-Shatri with a calm, heartfelt tone ideal for prayer and listening.",
+      "frequency": "FM 96.6"
+    },
+    {
+      "id": 7,
+      "name": "FM- Ahmad Al-Ajmi",
+      "nameAr": "إذاعة أحمد العجمي",
+      "streamUrl": "https://backup.qurango.net/radio/ahmad_alajmy",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094209/radio_stations_v2/radio_station_007.jpg",
+      "description": "Play Quran recitation by Ahmad Al-Ajmi, a widely loved style for daily listening, memorization, and spiritual focus.",
+      "frequency": "FM 96.7"
+    },
+    {
+      "id": 8,
+      "name": "FM- Ahmad Al-Hawashi",
+      "nameAr": "إذاعة أحمد الحواشي",
+      "streamUrl": "https://backup.qurango.net/radio/ahmad_alhawashi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094210/radio_stations_v2/radio_station_008.jpg",
+      "description": "Enjoy Quran recitation by Ahmad Al-Hawashi in clear streaming quality, perfect for relaxation, worship, and contemplation.",
+      "frequency": "FM 96.8"
+    },
+    {
+      "id": 9,
+      "name": "FM- Ahmad Saber",
+      "nameAr": "إذاعة أحمد صابر",
+      "streamUrl": "https://backup.qurango.net/radio/ahmad_saber",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094210/radio_stations_v2/radio_station_009.jpg",
+      "description": "Stream Quran recitation by Ahmad Saber with a traditional, soothing delivery suitable for continuous listening and devotion.",
+      "frequency": "FM 96.9"
+    },
+    {
+      "id": 10,
+      "name": "FM- Ahmad Nuaina",
+      "nameAr": "إذاعة أحمد نعينع",
+      "streamUrl": "https://backup.qurango.net/radio/ahmad_nauina",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094211/radio_stations_v2/radio_station_010.jpg",
+      "description": "Listen to renowned Egyptian Quran recitation by Ahmad Nuaina with moving maqamat and a timeless, reverent style.",
+      "frequency": "FM 96.10"
+    },
+    {
+      "id": 11,
+      "name": "FM- Akram Al-Alaqmi",
+      "nameAr": "إذاعة أكرم العلاقمي",
+      "streamUrl": "https://backup.qurango.net/radio/akram_alalaqmi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Yemen",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094212/radio_stations_v2/radio_station_011.jpg",
+      "description": "Play Quran recitation by Akram Al-Alaqmi in smooth streaming audio for remembrance, calm, and daily worship routines.",
+      "frequency": "FM 96.11"
+    },
+    {
+      "id": 12,
+      "name": "FM- Idris Abkar",
+      "nameAr": "إذاعة إدريس أبكر",
+      "streamUrl": "https://backup.qurango.net/radio/idrees_abkr",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094213/radio_stations_v2/radio_station_012.jpg",
+      "description": "Stream heartfelt Quran recitation by Idris Abkar with a gentle cadence suited for focus, reflection, and tranquility.",
+      "frequency": "FM 96.12"
+    },
+    {
+      "id": 13,
+      "name": "FM- Al-Zain Muhammad Ahmad",
+      "nameAr": "إذاعة الزين محمد أحمد",
+      "streamUrl": "https://backup.qurango.net/radio/alzain_mohammad_ahmad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Sudan",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094214/radio_stations_v2/radio_station_013.jpg",
+      "description": "Listen to Sudanese-style Quran recitation by Al-Zain Muhammad Ahmad with a warm tone and clear articulation.",
+      "frequency": "FM 96.13"
+    },
+    {
+      "id": 14,
+      "name": "FM- Al-Qari Yاسين",
+      "nameAr": "إذاعة القارئ ياسين",
+      "streamUrl": "https://backup.qurango.net/radio/alqaria_yassen",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094215/radio_stations_v2/radio_station_014.jpg",
+      "description": "Stream Quran recitation by Al-Qari Yاسين in continuous audio for daily listening, spiritual calm, and devotion.",
+      "frequency": "FM 96.14"
+    },
+    {
+      "id": 15,
+      "name": "FM- Aloyoon Al-Koshi",
+      "nameAr": "إذاعة العيون الكوشي",
+      "streamUrl": "https://backup.qurango.net/radio/aloyoon_alkoshi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Libya",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094215/radio_stations_v2/radio_station_015.jpg",
+      "description": "Enjoy Quran recitation by Aloyoon Al-Koshi with a distinctive, heartfelt style ideal for quiet moments and prayer.",
+      "frequency": "FM 96.15"
+    },
+    {
+      "id": 16,
+      "name": "FM- Tawfeeq Al-Sayegh",
+      "nameAr": "إذاعة توفيق الصايغ",
+      "streamUrl": "https://backup.qurango.net/radio/tawfeeq_assayegh",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094216/radio_stations_v2/radio_station_016.jpg",
+      "description": "Stream Quran recitation by Tawfeeq Al-Sayegh in clean audio, perfect for worship, contemplation, and daily routines.",
+      "frequency": "FM 96.16"
+    },
+    {
+      "id": 17,
+      "name": "FM- Jamal Shaker Abdullah",
+      "nameAr": "إذاعة جمال شاكر عبدالله",
+      "streamUrl": "https://backup.qurango.net/radio/jamal_shaker_abdullah",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094217/radio_stations_v2/radio_station_017.jpg",
+      "description": "Listen to Quran recitation by Jamal Shaker Abdullah with a steady rhythm and clear tajwid for easy listening.",
+      "frequency": "FM 96.17"
+    },
+    {
+      "id": 18,
+      "name": "FM- Khaled Al-Qahtani",
+      "nameAr": "إذاعة خالد القحطاني",
+      "streamUrl": "https://backup.qurango.net/radio/khaled_alqahtani",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094219/radio_stations_v2/radio_station_018.jpg",
+      "description": "Stream Quran recitation by Khaled Al-Qahtani with a peaceful delivery, ideal for reflection, study, and worship.",
+      "frequency": "FM 96.18"
+    },
+    {
+      "id": 19,
+      "name": "FM- Khalid AbdulKafi",
+      "nameAr": "إذاعة خالد عبدالكافي",
+      "streamUrl": "https://backup.qurango.net/radio/khalid_abdulkafi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094220/radio_stations_v2/radio_station_019.jpg",
+      "description": "Play Quran recitation by Khalid AbdulKafi in continuous streaming audio for spiritual focus and peaceful listening.",
+      "frequency": "FM 96.19"
+    },
+    {
+      "id": 20,
+      "name": "FM- Khalifa Al-Tunaiji",
+      "nameAr": "إذاعة خليفة الطنيجي",
+      "streamUrl": "https://backup.qurango.net/radio/khalifa_altunaiji",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "United Arab Emirates",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094221/radio_stations_v2/radio_station_020.jpg",
+      "description": "Listen to Quran recitation by Khalifa Al-Tunaiji with a soft, measured tone suitable for daily worship and calm.",
+      "frequency": "FM 96.20"
+    },
+    {
+      "id": 21,
+      "name": "FM- Saad Al-Ghamdi",
+      "nameAr": "إذاعة سعد الغامدي",
+      "streamUrl": "https://backup.qurango.net/radio/saad_alghamdi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094221/radio_stations_v2/radio_station_021.jpg",
+      "description": "Stream Quran recitation by Saad Al-Ghamdi with a clear, uplifting style great for memorization and daily listening.",
+      "frequency": "FM 96.21"
+    },
+    {
+      "id": 22,
+      "name": "FM- Saud Al-Shuraim",
+      "nameAr": "إذاعة سعود الشريم",
+      "streamUrl": "https://backup.qurango.net/radio/saud_alshuraim",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094222/radio_stations_v2/radio_station_022.jpg",
+      "description": "Listen to powerful Quran recitation by Sheikh Saud Al-Shuraim, recorded in a style loved in prayers and gatherings.",
+      "frequency": "FM 96.22"
+    },
+    {
+      "id": 23,
+      "name": "FM- Sahl Yassin",
+      "nameAr": "إذاعة سهل ياسين",
+      "streamUrl": "https://backup.qurango.net/radio/sahl_yassin",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Iraq",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094223/radio_stations_v2/radio_station_023.jpg",
+      "description": "Stream Quran recitation by Sahl Yassin in smooth audio for peaceful listening, devotion, and daily remembrance.",
+      "frequency": "FM 96.23"
+    },
+    {
+      "id": 24,
+      "name": "FM- Zaki Daghistani",
+      "nameAr": "إذاعة زكي داغستاني",
+      "streamUrl": "https://backup.qurango.net/radio/zaki_daghistani",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Syria",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094223/radio_stations_v2/radio_station_024.jpg",
+      "description": "Enjoy Quran recitation by Zaki Daghistani with an emotional, traditional sound ideal for deep reflection and worship.",
+      "frequency": "FM 96.24"
+    },
+    {
+      "id": 25,
+      "name": "FM- Sayed Ramadan",
+      "nameAr": "إذاعة سيد رمضان",
+      "streamUrl": "https://backup.qurango.net/radio/sayeed_ramadan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094224/radio_stations_v2/radio_station_025.jpg",
+      "description": "Listen to classic Egyptian Quran recitation by Sayed Ramadan with rich melody and clear tajwid in streaming audio.",
+      "frequency": "FM 96.25"
+    },
+    {
+      "id": 26,
+      "name": "FM- Shirzad Abdulrahman Taher",
+      "nameAr": "إذاعة شيرزاد عبدالرحمن طاهر",
+      "streamUrl": "https://backup.qurango.net/radio/shirazad_taher",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Iraq",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094225/radio_stations_v2/radio_station_026.jpg",
+      "description": "Stream Quran recitation by Shirzad Abdulrahman Taher with a gentle pace, ideal for listening, calm, and worship.",
+      "frequency": "FM 96.26"
+    },
+    {
+      "id": 27,
+      "name": "FM- Saber Abdulhakm",
+      "nameAr": "إذاعة صابر عبدالحكم",
+      "streamUrl": "https://backup.qurango.net/radio/saber_abdulhakm",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094225/radio_stations_v2/radio_station_027.jpg",
+      "description": "Play Quran recitation by Saber Abdulhakm in continuous audio, suitable for daily devotion and spiritual comfort.",
+      "frequency": "FM 96.27"
+    },
+    {
+      "id": 28,
+      "name": "FM- Salah Al-Budair",
+      "nameAr": "إذاعة صلاح البدير",
+      "streamUrl": "https://backup.qurango.net/radio/salah_albudair",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094226/radio_stations_v2/radio_station_028.jpg",
+      "description": "Listen to Quran recitation by Salah Al-Budair with a strong, prayer-like delivery in high-quality online streaming.",
+      "frequency": "FM 96.28"
+    },
+    {
+      "id": 29,
+      "name": "FM- Salah Al-Hashim",
+      "nameAr": "إذاعة صلاح الهاشم",
+      "streamUrl": "https://backup.qurango.net/radio/salah_alhashim",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094227/radio_stations_v2/radio_station_029.jpg",
+      "description": "Stream Quran recitation by Salah Al-Hashim with clear tajwid and a calm voice for focused, daily listening.",
+      "frequency": "FM 96.29"
+    },
+    {
+      "id": 30,
+      "name": "FM- Salah Bukhatir",
+      "nameAr": "إذاعة صلاح بو خاطر",
+      "streamUrl": "https://backup.qurango.net/radio/slaah_bukhatir",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "United Arab Emirates",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094228/radio_stations_v2/radio_station_030.jpg",
+      "description": "Enjoy Quran recitation by Salah Bukhatir, a popular warm style ideal for relaxation, worship, and remembrance.",
+      "frequency": "FM 96.30"
+    },
+    {
+      "id": 31,
+      "name": "FM- Adel Rayan",
+      "nameAr": "إذاعة عادل ريان",
+      "streamUrl": "https://backup.qurango.net/radio/adel_ryyan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Qatar",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094229/radio_stations_v2/radio_station_031.jpg",
+      "description": "Stream Quran recitation by Adel Rayan with a smooth cadence and clear pronunciation for daily spiritual listening.",
+      "frequency": "FM 96.31"
+    },
+    {
+      "id": 32,
+      "name": "FM- Abdulbari Al-Thubayti",
+      "nameAr": "إذاعة عبدالبارئ الثبيتي",
+      "streamUrl": "https://backup.qurango.net/radio/abdelbari_altoubayti",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094230/radio_stations_v2/radio_station_032.jpg",
+      "description": "Listen to Quran recitation by Abdulbari Al-Thubayti with a measured, prayerful tone in continuous streaming audio.",
+      "frequency": "FM 96.32"
+    },
+    {
+      "id": 33,
+      "name": "FM- Abdulbari Muhammad",
+      "nameAr": "إذاعة عبدالبارئ محمد",
+      "streamUrl": "https://backup.qurango.net/radio/abdulbari_mohammad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094231/radio_stations_v2/radio_station_033.jpg",
+      "description": "Stream Quran recitation by Abdulbari Muhammad with clear tajwid, ideal for studying, worship, and daily remembrance.",
+      "frequency": "FM 96.33"
+    },
+    {
+      "id": 34,
+      "name": "FM- AbdulBasit AbdulSamad (Mujawwad)",
+      "nameAr": "إذاعة عبدالباسط عبدالصمد",
+      "streamUrl": "https://backup.qurango.net/radio/abdulbasit_abdulsamad_mojawwad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Mujawwad",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094232/radio_stations_v2/radio_station_034.jpg",
+      "description": "Listen to legendary Mujawwad Quran recitation by AbdulBasit AbdulSamad with iconic melody and powerful presence.",
+      "frequency": "FM 96.34"
+    },
+    {
+      "id": 35,
+      "name": "FM- AbdulBasit AbdulSamad (Warsh)",
+      "nameAr": "إذاعة عبدالباسط عبدالصمد",
+      "streamUrl": "https://backup.qurango.net/radio/abdulbasit_abdulsamad_warsh",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Warsh",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094232/radio_stations_v2/radio_station_035.jpg",
+      "description": "Stream AbdulBasit AbdulSamad reciting in Warsh narration, a treasured style for learners and devoted listeners.",
+      "frequency": "FM 96.35"
+    },
+    {
+      "id": 36,
+      "name": "FM- AbdulBasit AbdulSamad",
+      "nameAr": "إذاعة عبدالباسط عبدالصمد",
+      "streamUrl": "https://backup.qurango.net/radio/abdulbasit_abdulsamad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094233/radio_stations_v2/radio_station_036.jpg",
+      "description": "Enjoy timeless Quran recitation by AbdulBasit AbdulSamad in continuous streaming audio for worship and reflection.",
+      "frequency": "FM 96.36"
+    },
+    {
+      "id": 37,
+      "name": "FM- Abdulrahman Al-Sudais",
+      "nameAr": "إذاعة عبدالرحمن السديس",
+      "streamUrl": "https://backup.qurango.net/radio/abdulrahman_alsudaes",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094234/radio_stations_v2/radio_station_037.jpg",
+      "description": "Stream Quran recitation by Sheikh Abdulrahman Al-Sudais with a powerful masjid-style delivery in clear audio.",
+      "frequency": "FM 96.37"
+    },
+    {
+      "id": 38,
+      "name": "FM- Abdulaziz Al-Ahmad",
+      "nameAr": "إذاعة عبدالعزيز الأحمد",
+      "streamUrl": "https://backup.qurango.net/radio/abdul_aziz_alahmad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094235/radio_stations_v2/radio_station_038.jpg",
+      "description": "Listen to Quran recitation by Abdulaziz Al-Ahmad in continuous streaming audio for daily worship and calm listening.",
+      "frequency": "FM 96.38"
+    },
+    {
+      "id": 39,
+      "name": "FM- Abdullah Al-Mattrod",
+      "nameAr": "إذاعة عبدالله المطرود",
+      "streamUrl": "https://backup.qurango.net/radio/abdullah_almattrod",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094235/radio_stations_v2/radio_station_039.jpg",
+      "description": "Stream Quran recitation by Abdullah Al-Mattrod with a soothing voice and clear tajwid for everyday listening.",
+      "frequency": "FM 96.39"
+    },
+    {
+      "id": 40,
+      "name": "FM- Abdullah Basfar",
+      "nameAr": "إذاعة عبدالله بصفر",
+      "streamUrl": "https://backup.qurango.net/radio/abdullah_basfer",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094236/radio_stations_v2/radio_station_040.jpg",
+      "description": "Listen to Quran recitation by Abdullah Basfar, a gentle and clear style ideal for reflection, prayer, and calm.",
+      "frequency": "FM 96.40"
+    },
+    {
+      "id": 41,
+      "name": "FM- Abdullah Khayyat",
+      "nameAr": "إذاعة عبدالله خياط",
+      "streamUrl": "https://backup.qurango.net/radio/abdullah_khayyat",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094237/radio_stations_v2/radio_station_041.jpg",
+      "description": "Stream Quran recitation by Sheikh Abdullah Khayyat with a classic masjid tone and clear recitation quality.",
+      "frequency": "FM 96.41"
+    },
+    {
+      "id": 42,
+      "name": "FM- Abdullah Al-Juhani",
+      "nameAr": "إذاعة عبدالله عواد الجهني",
+      "streamUrl": "https://backup.qurango.net/radio/abdullah_aljohany",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094238/radio_stations_v2/radio_station_042.jpg",
+      "description": "Listen to Quran recitation by Abdullah Al-Juhani with a calm, prayer-like delivery in continuous streaming audio.",
+      "frequency": "FM 96.42"
+    },
+    {
+      "id": 43,
+      "name": "FM- Abdulrasheed Soufi (Khalaf)",
+      "nameAr": "إذاعة عبدالرشيد صوفي",
+      "streamUrl": "https://backup.qurango.net/radio/abdulrasheed_soufi_khalaf",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Khalaf",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Somalia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094239/radio_stations_v2/radio_station_043.jpg",
+      "description": "Stream Quran recitation by Abdulrasheed Soufi in the Khalaf reading, clear and steady for focused listening.",
+      "frequency": "FM 96.43"
+    },
+    {
+      "id": 44,
+      "name": "FM- Abdulrasheed Soufi (As-Susi)",
+      "nameAr": "إذاعة عبدالرشيد صوفي",
+      "streamUrl": "https://backup.qurango.net/radio/abdulrasheed_soufi_assosi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "As-Susi",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Somalia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094240/radio_stations_v2/radio_station_044.jpg",
+      "description": "Listen to Abdulrasheed Soufi reciting in As-Susi narration, with crisp tajwid and a tranquil pace.",
+      "frequency": "FM 96.44"
+    },
+    {
+      "id": 45,
+      "name": "FM- Abdulmohsin Al-Harthy",
+      "nameAr": "إذاعة عبدالمحسن الحارثي",
+      "streamUrl": "https://backup.qurango.net/radio/abdulmohsin_alharthy",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094241/radio_stations_v2/radio_station_045.jpg",
+      "description": "Stream Quran recitation by Abdulmohsin Al-Harthy in clear audio for daily listening, worship, and reflection.",
+      "frequency": "FM 96.45"
+    },
+    {
+      "id": 46,
+      "name": "FM- Abdulmohsen Al-Qasim",
+      "nameAr": "إذاعة عبدالمحسن القاسم",
+      "streamUrl": "https://backup.qurango.net/radio/abdulmohsen_alqasim",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094242/radio_stations_v2/radio_station_046.jpg",
+      "description": "Listen to Quran recitation by Abdulmohsen Al-Qasim with a masjid-style cadence and strong, clear delivery.",
+      "frequency": "FM 96.46"
+    },
+    {
+      "id": 47,
+      "name": "FM- Abdulmohsin Al-Obaikan",
+      "nameAr": "إذاعة عبدالمحسن العبيكان",
+      "streamUrl": "https://backup.qurango.net/radio/abdulmohsin_alobaikan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094243/radio_stations_v2/radio_station_047.jpg",
+      "description": "Stream Quran recitation by Abdulmohsin Al-Obaikan in continuous audio, ideal for calm listening and devotion.",
+      "frequency": "FM 96.47"
+    },
+    {
+      "id": 48,
+      "name": "FM- Abdulhadi Kanakeri",
+      "nameAr": "إذاعة عبدالهادي أحمد كناكري",
+      "streamUrl": "https://backup.qurango.net/radio/abdulhadi_kanakeri",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094244/radio_stations_v2/radio_station_048.jpg",
+      "description": "Listen to Quran recitation by Abdulhadi Kanakeri with clear tajwid and a gentle, steady pace in streaming audio.",
+      "frequency": "FM 96.48"
+    },
+    {
+      "id": 49,
+      "name": "FM- Abdulwadood Haneef",
+      "nameAr": "إذاعة عبدالودود حنيف",
+      "streamUrl": "https://backup.qurango.net/radio/abdulwadood_haneef",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094244/radio_stations_v2/radio_station_049.jpg",
+      "description": "Stream Quran recitation by Abdulwadood Haneef with a calm tone and clear articulation for daily listening.",
+      "frequency": "FM 96.49"
+    },
+    {
+      "id": 50,
+      "name": "FM- Ali Al-Hudhaifi",
+      "nameAr": "إذاعة علي بن عبدالرحمن الحذيفي",
+      "streamUrl": "https://backup.qurango.net/radio/ali_alhuthaifi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094245/radio_stations_v2/radio_station_050.jpg",
+      "description": "Listen to Quran recitation by Ali Al-Hudhaifi with a well-known masjid style, clear tajwid, and steady pacing.",
+      "frequency": "FM 96.50"
+    },
+    {
+      "id": 51,
+      "name": "FM- Ali Al-Hudhaifi (Qalun)",
+      "nameAr": "إذاعة علي الحذيفي",
+      "streamUrl": "https://backup.qurango.net/radio/ali_alhuthaifi_qalon",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Qalun",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094246/radio_stations_v2/radio_station_051.jpg",
+      "description": "Stream Ali Al-Hudhaifi reciting in Qalun narration, ideal for learners of qira'at and devoted listeners.",
+      "frequency": "FM 96.51"
+    },
+    {
+      "id": 52,
+      "name": "FM- Ali Jaber",
+      "nameAr": " إذاعة علي جابر",
+      "streamUrl": "https://backup.qurango.net/radio/ali_jaber",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094246/radio_stations_v2/radio_station_052.jpg",
+      "description": "Listen to classic Quran recitation by Ali Jaber with a deeply moving masjid tone in continuous streaming audio.",
+      "frequency": "FM 96.52"
+    },
+    {
+      "id": 53,
+      "name": "FM- Ali Hajjaj Al-Souasi",
+      "nameAr": " إذاعة علي حجاج السويسي",
+      "streamUrl": "https://backup.qurango.net/radio/ali_hajjaj_alsouasi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Tunisia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094247/radio_stations_v2/radio_station_053.jpg",
+      "description": "Stream Quran recitation by Ali Hajjaj Al-Souasi with clear tajwid and a traditional North African recitation feel.",
+      "frequency": "FM 96.53"
+    },
+    {
+      "id": 54,
+      "name": "FM- Emad Zuhair Hafez",
+      "nameAr": " إذاعة عماد زهير حافظ",
+      "streamUrl": "https://backup.qurango.net/radio/emad_hafez",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094248/radio_stations_v2/radio_station_054.jpg",
+      "description": "Listen to Quran recitation by Emad Zuhair Hafez in smooth streaming audio for worship, calm, and reflection.",
+      "frequency": "FM 96.54"
+    },
+    {
+      "id": 55,
+      "name": "FM- Omar Al-Qazabri",
+      "nameAr": " إذاعة عمر القزابري",
+      "streamUrl": "https://backup.qurango.net/radio/omar_alqazabri",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Morocco",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094249/radio_stations_v2/radio_station_055.jpg",
+      "description": "Stream Quran recitation by Omar Al-Qazabri with a calm Moroccan style, ideal for focus, study, and prayer.",
+      "frequency": "FM 96.55"
+    },
+    {
+      "id": 56,
+      "name": "FM- Fares Abbad",
+      "nameAr": " إذاعة فارس عباد",
+      "streamUrl": "https://backup.qurango.net/radio/fares_abbad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Yemen",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094250/radio_stations_v2/radio_station_056.jpg",
+      "description": "Listen to Quran recitation by Fares Abbad with a deeply emotional tone, perfect for night listening and reflection.",
+      "frequency": "FM 96.56"
+    },
+    {
+      "id": 57,
+      "name": "FM- Nasser Al-Qatami",
+      "nameAr": " إذاعة ناصر القطامي",
+      "streamUrl": "https://backup.qurango.net/radio/nasser_alqatami",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094251/radio_stations_v2/radio_station_057.jpg",
+      "description": "Stream Quran recitation by Nasser Al-Qatami with a soft, beautiful delivery ideal for daily listening and worship.",
+      "frequency": "FM 96.57"
+    },
+    {
+      "id": 58,
+      "name": "FM- Nabil Al-Rifai",
+      "nameAr": " إذاعة نبيل الرفاعي",
+      "streamUrl": "https://backup.qurango.net/radio/nabil_al_rifay",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094252/radio_stations_v2/radio_station_058.jpg",
+      "description": "Listen to moving Quran recitation by Nabil Al-Rifai with a heartfelt tone in high-quality streaming audio.",
+      "frequency": "FM 96.58"
+    },
+    {
+      "id": 59,
+      "name": "FM- Neamah Al-Hassan",
+      "nameAr": " إذاعة نعمة الحسان",
+      "streamUrl": "https://backup.qurango.net/radio/neamah_alhassan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094253/radio_stations_v2/radio_station_059.jpg",
+      "description": "Stream Quran recitation by Neamah Al-Hassan with clear tajwid and a calm pace for daily spiritual listening.",
+      "frequency": "FM 96.59"
+    },
+    {
+      "id": 60,
+      "name": "FM- Hani Al-Rifai",
+      "nameAr": " إذاعة هاني الرفاعي",
+      "streamUrl": "https://backup.qurango.net/radio/hani_arrifai",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094254/radio_stations_v2/radio_station_060.jpg",
+      "description": "Listen to Quran recitation by Hani Al-Rifai with a soothing, balanced delivery ideal for continuous listening.",
+      "frequency": "FM 96.60"
+    },
+    {
+      "id": 61,
+      "name": "FM- Waleed Al-Naehi",
+      "nameAr": " إذاعة وليد النائحي",
+      "streamUrl": "https://backup.qurango.net/radio/waleed_alnaehi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "United Arab Emirates",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094255/radio_stations_v2/radio_station_061.jpg",
+      "description": "Stream Quran recitation by Waleed Al-Naehi with a gentle tone and clear pronunciation for daily worship and calm.",
+      "frequency": "FM 96.61"
+    },
+    {
+      "id": 62,
+      "name": "FM- Yasser Al-Dosari",
+      "nameAr": " إذاعة ياسر الدوسري",
+      "streamUrl": "https://backup.qurango.net/radio/yasser_aldosari",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094255/radio_stations_v2/radio_station_062.jpg",
+      "description": "Listen to Quran recitation by Yasser Al-Dosari with a strong, emotional masjid delivery in high-quality streaming.",
+      "frequency": "FM 96.62"
+    },
+    {
+      "id": 63,
+      "name": "FM- Yasser Al-Qurashi",
+      "nameAr": " إذاعة ياسر القرشي",
+      "streamUrl": "https://backup.qurango.net/radio/yasser_alqurashi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094256/radio_stations_v2/radio_station_063.jpg",
+      "description": "Stream Quran recitation by Yasser Al-Qurashi with a calm and clear style, perfect for daily remembrance.",
+      "frequency": "FM 96.63"
+    },
+    {
+      "id": 64,
+      "name": "FM- Yasser Al-Mazrooei",
+      "nameAr": " إذاعة ياسر المزروعي ",
+      "streamUrl": "https://backup.qurango.net/radio/yasser_almazroyee",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "United Arab Emirates",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094257/radio_stations_v2/radio_station_064.jpg",
+      "description": "Listen to Quran recitation by Yasser Al-Mazrooei with a smooth, gentle pace ideal for calm, worship, and study.",
+      "frequency": "FM 96.64"
+    },
+    {
+      "id": 65,
+      "name": "FM- Yahya Hawwa",
+      "nameAr": " إذاعة يحيى حوا",
+      "streamUrl": "https://backup.qurango.net/radio/yahya_hawwa",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Syria",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094257/radio_stations_v2/radio_station_065.jpg",
+      "description": "Stream Quran recitation by Yahya Hawwa with clear tajwid and a comforting tone for daily listening and reflection.",
+      "frequency": "FM 96.65"
+    },
+    {
+      "id": 66,
+      "name": "FM- Yousef Al-Shoaey",
+      "nameAr": " إذاعة يوسف الشويعي",
+      "streamUrl": "https://backup.qurango.net/radio/yousef_alshoaey",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094258/radio_stations_v2/radio_station_066.jpg",
+      "description": "Listen to Quran recitation by Yousef Al-Shoaey in continuous streaming audio for peaceful worship and daily remembrance.",
+      "frequency": "FM 96.66"
+    },
+    {
+      "id": 67,
+      "name": "FM- Maher Al-Muaiqly",
+      "nameAr": " إذاعة ماهر المعيقلي",
+      "streamUrl": "https://backup.qurango.net/radio/maher",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094259/radio_stations_v2/radio_station_067.jpg",
+      "description": "Stream Quran recitation by Maher Al-Muaiqly with a widely loved masjid tone, clear tajwid, and calm pacing.",
+      "frequency": "FM 96.67"
+    },
+    {
+      "id": 68,
+      "name": "FM- Muhammad Al-Tablawi",
+      "nameAr": " إذاعة محمد الطبلاوي",
+      "streamUrl": "https://backup.qurango.net/radio/mohammad_altablaway",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094259/radio_stations_v2/radio_station_068.jpg",
+      "description": "Listen to classic Egyptian Quran recitation by Muhammad Al-Tablawi with rich melody and traditional maqamat.",
+      "frequency": "FM 96.68"
+    },
+    {
+      "id": 69,
+      "name": "FM- Mohammed Al-Luhaidan",
+      "nameAr": " إذاعة محمد اللحيدان",
+      "streamUrl": "https://backup.qurango.net/radio/mohammed_allohaidan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094260/radio_stations_v2/radio_station_069.jpg",
+      "description": "Stream Quran recitation by Mohammed Al-Luhaidan with a deep, emotional voice ideal for night prayers and reflection.",
+      "frequency": "FM 96.69"
+    },
+    {
+      "id": 70,
+      "name": "FM- Muhammad Ayyub",
+      "nameAr": " إذاعة محمد أيوب",
+      "streamUrl": "https://backup.qurango.net/radio/mohammed_ayyub",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094261/radio_stations_v2/radio_station_070.jpg",
+      "description": "Listen to Quran recitation by Muhammad Ayyub with a clean, balanced tone and strong tajwid in streaming audio.",
+      "frequency": "FM 96.70"
+    },
+    {
+      "id": 71,
+      "name": "FM- Mohammad Saleh Alim Shah",
+      "nameAr": " إذاعة محمد صالح عالم شاه",
+      "streamUrl": "https://backup.qurango.net/radio/mohammad_saleh_alim_shah",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Pakistan",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094262/radio_stations_v2/radio_station_071.jpg",
+      "description": "Stream Quran recitation by Mohammad Saleh Alim Shah with clear pronunciation and a steady pace for daily listening.",
+      "frequency": "FM 96.71"
+    },
+    {
+      "id": 72,
+      "name": "FM- Muhammad Jibreel",
+      "nameAr": " إذاعة محمد جبريل",
+      "streamUrl": "https://backup.qurango.net/radio/mohammed_jibreel",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094263/radio_stations_v2/radio_station_072.jpg",
+      "description": "Listen to Quran recitation by Muhammad Jibreel with an emotional, prayer-like delivery in high-quality streaming audio.",
+      "frequency": "FM 96.72"
+    },
+    {
+      "id": 73,
+      "name": "FM- Muhammad Siddiq Al-Minshawi",
+      "nameAr": " إذاعة محمد صديق المنشاوي",
+      "streamUrl": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094263/radio_stations_v2/radio_station_073.jpg",
+      "description": "Stream Quran recitation by Muhammad Siddiq Al-Minshawi with a humble, deeply moving Egyptian style loved worldwide.",
+      "frequency": "FM 96.73"
+    },
+    {
+      "id": 74,
+      "name": "FM- Muhammad Siddiq Al-Minshawi (Mujawwad)",
+      "nameAr": " إذاعة محمد صديق المنشاوي",
+      "streamUrl": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi_mojawwad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Mujawwad",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094264/radio_stations_v2/radio_station_074.jpg",
+      "description": "Listen to Mujawwad Quran recitation by Muhammad Siddiq Al-Minshawi with rich melody and profound spiritual depth.",
+      "frequency": "FM 96.74"
+    },
+    {
+      "id": 75,
+      "name": "FM- Mohammad AbdulKareem",
+      "nameAr": " إذاعة محمد عبدالكريم",
+      "streamUrl": "https://backup.qurango.net/radio/mohammad_abdullkarem",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094265/radio_stations_v2/radio_station_075.jpg",
+      "description": "Stream Quran recitation by Mohammad AbdulKareem with a calm voice and clear tajwid for daily worship and reflection.",
+      "frequency": "FM 96.75"
+    },
+    {
+      "id": 76,
+      "name": "FM- Mohammad Al-Abdullah (Al-Bazzi)",
+      "nameAr": " إذاعة محمد عبدالحكيم سعيد العبدالله",
+      "streamUrl": "https://backup.qurango.net/radio/mohammad_alabdullah_albizi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Al-Bazzi",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094266/radio_stations_v2/radio_station_076.jpg",
+      "description": "Listen to Mohammad Al-Abdullah reciting with Al-Bazzi narration, a beautiful qira'at stream for learners and listeners.",
+      "frequency": "FM 96.76"
+    },
+    {
+      "id": 77,
+      "name": "FM- Mohammad Al-Abdullah (Ad-Duri)",
+      "nameAr": " إذاعة محمد عبدالحكيم سعيد العبدالله",
+      "streamUrl": "https://backup.qurango.net/radio/mohammad_alabdullah_aldorai",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Ad-Duri",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094267/radio_stations_v2/radio_station_077.jpg",
+      "description": "Stream Mohammad Al-Abdullah in Ad-Duri narration with clear tajwid and a steady pace for qira'at listening.",
+      "frequency": "FM 96.77"
+    },
+    {
+      "id": 78,
+      "name": "FM- Mahmoud Khalil Al-Hussary",
+      "nameAr": " إذاعة محمود خليل الحصري",
+      "streamUrl": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094268/radio_stations_v2/radio_station_078.jpg",
+      "description": "Listen to the precise, teacher-like Quran recitation of Mahmoud Khalil Al-Hussary, ideal for learning tajwid.",
+      "frequency": "FM 96.78"
+    },
+    {
+      "id": 79,
+      "name": "FM- Mahmoud Khalil Al-Hussary (Mujawwad)",
+      "nameAr": " إذاعة محمود خليل الحصري",
+      "streamUrl": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary_mojawwad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Mujawwad",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094269/radio_stations_v2/radio_station_079.jpg",
+      "description": "Stream Mujawwad Quran recitation by Mahmoud Khalil Al-Hussary with beautiful melody and careful articulation.",
+      "frequency": "FM 96.79"
+    },
+    {
+      "id": 80,
+      "name": "FM- Mahmoud Khalil Al-Hussary (Warsh)",
+      "nameAr": " إذاعة محمود خليل الحصري",
+      "streamUrl": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary_warsh",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Warsh",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094270/radio_stations_v2/radio_station_080.jpg",
+      "description": "Listen to Mahmoud Khalil Al-Hussary reciting in Warsh narration, a clear and educational qira'at stream.",
+      "frequency": "FM 96.80"
+    },
+    {
+      "id": 81,
+      "name": "FM- Mahmoud Ali Al-Banna",
+      "nameAr": " إذاعة محمود علي البنا",
+      "streamUrl": "https://backup.qurango.net/radio/mahmoud_ali__albanna",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094271/radio_stations_v2/radio_station_081.jpg",
+      "description": "Stream classic Egyptian Quran recitation by Mahmoud Ali Al-Banna with elegant melody and clear tajwid.",
+      "frequency": "FM 96.81"
+    },
+    {
+      "id": 82,
+      "name": "FM- Mahmoud Ali Al-Banna (Mujawwad)",
+      "nameAr": " إذاعة محمود علي البنا",
+      "streamUrl": "https://backup.qurango.net/radio/mahmoud_ali__albanna_mojawwad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Mujawwad",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094272/radio_stations_v2/radio_station_082.jpg",
+      "description": "Listen to Mujawwad Quran recitation by Mahmoud Ali Al-Banna with rich maqamat and a classic Egyptian performance.",
+      "frequency": "FM 96.82"
+    },
+    {
+      "id": 83,
+      "name": "FM- Mishary Alafasy",
+      "nameAr": " إذاعة مشاري العفاسي",
+      "streamUrl": "https://backup.qurango.net/radio/mishary_alafasi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094273/radio_stations_v2/radio_station_083.jpg",
+      "description": "Stream Quran recitation by Mishary Alafasy with a widely loved, calming voice perfect for daily listening and worship.",
+      "frequency": "FM 96.83"
+    },
+    {
+      "id": 84,
+      "name": "FM- Mustafa Ismail",
+      "nameAr": " إذاعة مصطفى إسماعيل",
+      "streamUrl": "https://backup.qurango.net/radio/mustafa_ismail",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094274/radio_stations_v2/radio_station_084.jpg",
+      "description": "Listen to masterful Egyptian Quran recitation by Mustafa Ismail, known for exceptional maqamat and artistry.",
+      "frequency": "FM 96.84"
+    },
+    {
+      "id": 85,
+      "name": "FM- Mustafa Al-Lahoni",
+      "nameAr": " إذاعة مصطفى اللاهوني",
+      "streamUrl": "https://backup.qurango.net/radio/mustafa_allahoni",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094275/radio_stations_v2/radio_station_085.jpg",
+      "description": "Stream Quran recitation by Mustafa Al-Lahoni with a clear, gentle style suitable for worship and reflection.",
+      "frequency": "FM 96.85"
+    },
+    {
+      "id": 86,
+      "name": "FM- Mustafa Raad Al-Azawy",
+      "nameAr": " إذاعة مصطفى رعد العزاوي",
+      "streamUrl": "https://backup.qurango.net/radio/mustafa_raad_alazawy",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Iraq",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094275/radio_stations_v2/radio_station_086.jpg",
+      "description": "Listen to Quran recitation by Mustafa Raad Al-Azawy with a calm Iraqi style in continuous streaming audio.",
+      "frequency": "FM 96.86"
+    },
+    {
+      "id": 87,
+      "name": "FM- Muftah Al-Saltany (Ad-Duri ‘an Abi ‘Amr)",
+      "nameAr": " إذاعة مفتاح السلطني",
+      "streamUrl": "https://backup.qurango.net/radio/muftah_alsaltany_aldori_an_abi_amr ",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Ad-Duri",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Libya",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094276/radio_stations_v2/radio_station_087.jpg",
+      "description": "Stream Muftah Al-Saltany in Ad-Duri ‘an Abi ‘Amr reading, a specialized qira'at station for learners.",
+      "frequency": "FM 96.87"
+    },
+    {
+      "id": 88,
+      "name": "FM- Maher Shakhashero",
+      "nameAr": " إذاعة ماهر شخاشيرو",
+      "streamUrl": "https://backup.qurango.net/radio/maher_shakhashero",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Syria",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094277/radio_stations_v2/radio_station_088.jpg",
+      "description": "Listen to Quran recitation by Maher Shakhashero with a soft, heartfelt style in smooth online streaming audio.",
+      "frequency": "FM 96.88"
+    },
+    {
+      "id": 89,
+      "name": "FM- Mahmoud Al-Sheimy",
+      "nameAr": " إذاعة محمود الشيمي",
+      "streamUrl": "https://backup.qurango.net/radio/mahmood_alsheimy",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094278/radio_stations_v2/radio_station_089.jpg",
+      "description": "Stream Quran recitation by Mahmoud Al-Sheimy with clear tajwid and a calm tone for daily listening and worship.",
+      "frequency": "FM 96.89"
+    },
+    {
+      "id": 90,
+      "name": "FM- Khalid Al-Muhanna",
+      "nameAr": " إذاعة خالد المهنا",
+      "streamUrl": "https://backup.qurango.net/radio/khalid_almohana",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094279/radio_stations_v2/radio_station_090.jpg",
+      "description": "Listen to Quran recitation by Khalid Al-Muhanna with a measured, tranquil delivery in continuous streaming audio.",
+      "frequency": "FM 96.90"
+    },
+    {
+      "id": 91,
+      "name": "FM- Adel Al-Kalbani",
+      "nameAr": " إذاعة عادل الكلباني",
+      "streamUrl": "https://backup.qurango.net/radio/adel_alkhalbany",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094280/radio_stations_v2/radio_station_091.jpg",
+      "description": "Stream Quran recitation by Adel Al-Kalbani with a strong masjid tone and clear tajwid for daily worship.",
+      "frequency": "FM 96.91"
+    },
+    {
+      "id": 92,
+      "name": "FM- Mousa Bilal",
+      "nameAr": " إذاعة موسى بلال",
+      "streamUrl": "https://backup.qurango.net/radio/mousa_bilal",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Sudan",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094281/radio_stations_v2/radio_station_092.jpg",
+      "description": "Listen to Quran recitation by Mousa Bilal with a warm tone and clear articulation in continuous streaming audio.",
+      "frequency": "FM 96.92"
+    },
+    {
+      "id": 93,
+      "name": "FM- Hatem Fareed Al-Wa'er",
+      "nameAr": "حاتم فريد الواعر",
+      "streamUrl": "https://backup.qurango.net/radio/hatem_fareed_alwaer",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Syria",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094282/radio_stations_v2/radio_station_093.jpg",
+      "description": "Stream Quran recitation by Hatem Fareed Al-Wa'er in clear audio for daily listening, prayer, and spiritual peace.",
+      "frequency": "FM 96.93"
+    },
+    {
+      "id": 94,
+      "name": "FM- Mahmoud Al-Rifai",
+      "nameAr": " إذاعة محمود الرفاعي",
+      "streamUrl": "https://backup.qurango.net/radio/mahmood_al_rifai",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094283/radio_stations_v2/radio_station_094.jpg",
+      "description": "Listen to Quran recitation by Mahmoud Al-Rifai with a calm voice and clear tajwid in continuous streaming audio.",
+      "frequency": "FM 96.94"
+    },
+    {
+      "id": 95,
+      "name": "FM- Ibrahim Al-Dosari",
+      "nameAr": " إذاعة ابراهيم الدوسري",
+      "streamUrl": "https://backup.qurango.net/radio/ibrahim_aldosari",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094284/radio_stations_v2/radio_station_095.jpg",
+      "description": "Stream Quran recitation by Ibrahim Al-Dosari with a steady pace and clear pronunciation for daily worship and calm.",
+      "frequency": "FM 96.95"
+    },
+    {
+      "id": 96,
+      "name": "FM- Muftah Al-Saltany (Ad-Durai)",
+      "nameAr": " إذاعة مفتاح السلطني",
+      "streamUrl": "https://backup.qurango.net/radio/muftah_alsaltany_aldorai",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Ad-Duri",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Libya",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094285/radio_stations_v2/radio_station_096.jpg",
+      "description": "Listen to Muftah Al-Saltany in Ad-Duri narration (variant stream) with clear tajwid and stable audio streaming.",
+      "frequency": "FM 96.96"
+    },
+    {
+      "id": 97,
+      "name": "FM- Jamaan Al-Osaimi",
+      "nameAr": " إذاعة جمعان العصيمي",
+      "streamUrl": "https://backup.qurango.net/radio/jamaan_alosaimi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094285/radio_stations_v2/radio_station_097.jpg",
+      "description": "Stream Quran recitation by Jamaan Al-Osaimi with a calm delivery and clear pronunciation for daily listening.",
+      "frequency": "FM 96.97"
+    },
+    {
+      "id": 98,
+      "name": "FM- Muftah Al-Saltany",
+      "nameAr": " إذاعة مفتاح السلطني",
+      "streamUrl": "https://backup.qurango.net/radio/muftah_alsaltany",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Libya",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094286/radio_stations_v2/radio_station_098.jpg",
+      "description": "Listen to Quran recitation by Muftah Al-Saltany in continuous streaming audio, focused on qira'at and tajwid clarity.",
+      "frequency": "FM 96.98"
+    },
+    {
+      "id": 99,
+      "name": "FM- Yousef Bin Noah Ahmad",
+      "nameAr": " إذاعة يوسف بن نوح أحمد",
+      "streamUrl": "https://backup.qurango.net/radio/yousef_bin_noah_ahmad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpufo",
+      "description": "Stream Quran recitation by Yousef Bin Noah Ahmad with a smooth tone and clear tajwid for daily worship and calm.",
+      "frequency": "FM 96.99"
+    },
+    {
+      "id": 100,
+      "name": "FM- Muftah Al-Saltany (Ibn Dhakwan ‘an Ibn ‘Amr)",
+      "nameAr": " إذاعة مفتاح السلطني",
+      "streamUrl": "https://backup.qurango.net/radio/muftah_alsaltany_ibn_thakwan_an_ibn_amr",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Qira'at",
+        "Ibn Dhakwan",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Libya",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094286/radio_stations_v2/radio_station_098.jpg",
+      "description": "Listen to Muftah Al-Saltany in Ibn Dhakwan narration, a specialized qira'at stream for advanced listeners.",
+      "frequency": "FM 96.100"
+    },
+    {
+      "id": 101,
+      "name": "FM- Moeedh Al-Harthi",
+      "nameAr": " إذاعة معيض الحارثي",
+      "streamUrl": "https://backup.qurango.net/radio/moeedh_alharthi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150285/radio_stations/station_101_muaidh_al_harthy.jpg",
+      "description": "Stream Quran recitation by Moeedh Al-Harthi with a gentle delivery and clear pronunciation for daily listening.",
+      "frequency": "FM 96.101"
+    },
+    {
+      "id": 102,
+      "name": "FM- Mohammad Rashad Al-Shareef",
+      "nameAr": " إذاعة محمد رشاد الشريف",
+      "streamUrl": "https://backup.qurango.net/radio/mohammad_rashad_alshareef",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150286/radio_stations/station_102_mohammad_rashad_al_shareef.jpg",
+      "description": "Listen to Quran recitation by Mohammad Rashad Al-Shareef with a calm masjid tone and clean streaming audio.",
+      "frequency": "FM 96.102"
+    },
+    {
+      "id": 103,
+      "name": "FM- Ahmad Khader Al-Trabulsi",
+      "nameAr": " إذاعة أحمد خضر الطرابلسي",
+      "streamUrl": "https://backup.qurango.net/radio/ahmad_khader_altarabulsi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Lebanon",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150287/radio_stations/station_103_ahmad_khader_al_tarabulsi.jpg",
+      "description": "Stream Quran recitation by Ahmad Khader Al-Trabulsi with clear tajwid and a soothing cadence for daily listening.",
+      "frequency": "FM 96.103"
+    },
+    {
+      "id": 104,
+      "name": "FM- Ahmed Al-Trabulsi",
+      "nameAr": " إذاعة أحمد الطرابلسي",
+      "streamUrl": "https://backup.qurango.net/radio/ahmed_altrabulsi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Lebanon",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150287/radio_stations/station_104_ahmad_al_tarabulsi.jpg",
+      "description": "Listen to Quran recitation by Ahmed Al-Trabulsi in smooth streaming audio, ideal for worship and reflection.",
+      "frequency": "FM 96.104"
+    },
+    {
+      "id": 105,
+      "name": "FM- Abdullah Al-Kandari",
+      "nameAr": " إذاعة عبدالله الكندري",
+      "streamUrl": "https://backup.qurango.net/radio/abdullah_alkandari",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150288/radio_stations/station_105_abdullah_al_kandari.jpg",
+      "description": "Stream Quran recitation by Abdullah Al-Kandari with clear tajwid and a calm pace for daily listening and worship.",
+      "frequency": "FM 96.105"
+    },
+    {
+      "id": 106,
+      "name": "FM- Ahmed Amer",
+      "nameAr": " إذاعة أحمد عامر",
+      "streamUrl": "https://backup.qurango.net/radio/ahmed_amer",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150288/radio_stations/station_106_ahmad_amer.jpg",
+      "description": "Listen to Quran recitation by Ahmed Amer with a traditional style and clear tajwid in continuous streaming audio.",
+      "frequency": "FM 96.106"
+    },
+    {
+      "id": 107,
+      "name": "FM- Mohammed Osman Khan",
+      "nameAr": "إذاعة محمد عثمان خان",
+      "streamUrl": "https://backup.qurango.net/radio/mohammed_osman_khan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Pakistan",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150289/radio_stations/station_107_mohammad_othman_khan.jpg",
+      "description": "Stream Quran recitation by Mohammed Osman Khan with clear articulation and steady pacing for daily listening and devotion.",
+      "frequency": "FM 96.107"
+    },
+    {
+      "id": 108,
+      "name": "FM- Addokali Mohammad Al-Alim",
+      "nameAr": " إذاعة الدوكالي محمد العالم",
+      "streamUrl": "https://backup.qurango.net/radio/addokali_mohammad_alalim",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Morocco",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150290/radio_stations/station_108_al_dokali_mohammad_al_alam.jpg",
+      "description": "Listen to Moroccan Quran recitation by Addokali Mohammad Al-Alim with a calm, clear style in streaming audio.",
+      "frequency": "FM 96.108"
+    },
+    {
+      "id": 109,
+      "name": "FM- Mohammad AbdulKareem (Al-Asbahani)",
+      "nameAr": " إذاعة محمد عبدالكريم",
+      "streamUrl": "https://backup.qurango.net/radio/mohammad_abdullkarem_alasbahani",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094265/radio_stations_v2/radio_station_075.jpg",
+      "description": "Stream Quran recitation by Mohammad AbdulKareem (Al-Asbahani) with clear tajwid and steady pacing for daily worship.",
+      "frequency": "FM 96.109"
+    },
+    {
+      "id": 110,
+      "name": "FM- Al-Fateh Al-Zubair",
+      "nameAr": " إذاعة الفاتح محمد الزبير",
+      "streamUrl": "https://backup.qurango.net/radio/alfateh_alzubair",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Sudan",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150323/radio_stations/station_110_alfateh_mohammad_al_zubair.jpg",
+      "description": "Listen to Quran recitation by Al-Fateh Al-Zubair with a warm Sudanese tone and clear pronunciation in streaming audio.",
+      "frequency": "FM 96.110"
+    },
+    {
+      "id": 111,
+      "name": "FM- Tareq Abdulghani Daawob",
+      "nameAr": " إذاعة طارق عبدالغني دعوب",
+      "streamUrl": "https://backup.qurango.net/radio/tareq_abdulgani_daawob",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Yemen",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150324/radio_stations/station_111_tareq_abdulghani_daoub.jpg",
+      "description": "Stream Quran recitation by Tareq Abdulghani Daawob with clear tajwid and a calm rhythm for daily remembrance.",
+      "frequency": "FM 96.111"
+    },
+    {
+      "id": 112,
+      "name": "FM- Mixed Reciters (General)",
+      "nameAr": "-الإذاعة العامة - اذاعة متنوعة لمختلف القراء",
+      "streamUrl": "https://backup.qurango.net/radio/mix",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual",
+        "Mix"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150325/radio_stations/station_112_general_radio.jpg",
+      "description": "A mixed Quran radio station featuring multiple reciters—perfect for continuous listening, discovery, and daily worship.",
+      "frequency": "FM 96.112"
+    },
+    {
+      "id": 113,
+      "name": "FM- Humble & Emotional Recitations",
+      "nameAr": "إذاعة -تلاوات خاشعة-",
+      "streamUrl": "https://backup.qurango.net/radio/salma",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Khushoo",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150325/radio_stations/station_113_humble_recitations.jpg",
+      "description": "Stream deeply humble, emotional Quran recitations (khushu’) for tranquility, heartfelt reflection, and worship.",
+      "frequency": "FM 96.113"
+    },
+    {
+      "id": 114,
+      "name": "Eid Takbeerat Radio",
+      "nameAr": "إذاعة تكبيرات العيد",
+      "streamUrl": "https://backup.qurango.net/radio/eid",
+      "streamFormat": "unknown",
+      "genre": [
+        "Takbeerat",
+        "Islamic",
+        "Spiritual",
+        "Eid"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150326/radio_stations/station_114_eid_takbeerat.jpg",
+      "description": "Listen to Eid Takbeerat streaming audio—uplifting remembrance for Eid days, gatherings, and joyful celebration.",
+      "frequency": "FM 96.114"
+    },
+    {
+      "id": 115,
+      "name": "FM- Abdulrahman Al-Majed",
+      "nameAr": " إذاعة عبدالرحمن الماجد",
+      "streamUrl": "https://backup.qurango.net/radio/abdulrahman_almajed",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150327/radio_stations/station_115_abdulrahman_al_majed.jpg",
+      "description": "Stream Quran recitation by Abdulrahman Al-Majed with a calm, clear masjid tone for daily listening and worship.",
+      "frequency": "FM 96.115"
+    },
+    {
+      "id": 116,
+      "name": "Islamic Radio — General Fatwas",
+      "nameAr": "إذاعة الفتاوى العامة",
+      "streamUrl": "https://backup.qurango.net/radio/fatwa",
+      "streamFormat": "unknown",
+      "genre": [
+        "Islamic Talk",
+        "Fatwa",
+        "Islamic Education"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150328/radio_stations/station_117_general_fatwas.jpg",
+      "description": "Stream general Islamic fatwas and guidance in audio format—ideal for learning, reminders, and everyday questions.",
+      "frequency": "FM 96.116"
+    },
+    {
+      "id": 117,
+      "name": "Islamic Radio — Ruqyah Shar'iyyah",
+      "nameAr": "إذاعة الرقية الشرعية",
+      "streamUrl": "https://backup.qurango.net/radio/roqiah",
+      "streamFormat": "unknown",
+      "genre": [
+        "Ruqyah",
+        "Islamic",
+        "Spiritual",
+        "Quran"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150531/radio_stations/station_118_ruqya_sharia.jpg",
+      "description": "Listen to Ruqyah Shar'iyyah audio stream with Quranic recitations and supplications for comfort and spiritual wellbeing.",
+      "frequency": "FM 96.117"
+    },
+    {
+      "id": 118,
+      "name": "Surah Al-Baqarah Radio (Multiple Reciters)",
+      "nameAr": "إذاعة ---سورة البقرة - لعدد من القراء---",
+      "streamUrl": "https://backup.qurango.net/radio/albaqarah",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Surah Al-Baqarah",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150532/radio_stations/station_119_surah_al_baqarah.jpg",
+      "description": "Stream Surah Al-Baqarah continuously by multiple reciters—ideal for daily listening, ruqyah routines, and reflection.",
+      "frequency": "FM 96.118"
+    },
+    {
+      "id": 119,
+      "name": "FM- Tafsir (Quran Explanation)",
+      "nameAr": "إذاعة --تفسير القران الكريم--",
+      "streamUrl": "https://backup.qurango.net/radio/tafseer",
+      "streamFormat": "unknown",
+      "genre": [
+        "Tafsir",
+        "Islamic Education",
+        "Quran"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150533/radio_stations/station_120_tafsir_al_quran.jpg",
+      "description": "Listen to Quran Tafsir audio—clear explanations and lessons to help understand meanings, context, and guidance.",
+      "frequency": "FM 96.119"
+    },
+    {
+      "id": 120,
+      "name": "FM- Khalid Al-Jalil",
+      "nameAr": "إذاعة خالد الجليل",
+      "streamUrl": "https://backup.qurango.net/radio/khalid_aljileel",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150534/radio_stations/station_121_khaled_al_jaleel.jpg",
+      "description": "Stream Quran recitation by Khalid Al-Jalil with a deeply emotional tone, perfect for night listening and reflection.",
+      "frequency": "FM 96.120"
+    },
+    {
+      "id": 121,
+      "name": "FM- Nasser Al-Majed",
+      "nameAr": "إذاعة ناصر الماجد",
+      "streamUrl": "https://backup.qurango.net/radio/nasser_almajed",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150535/radio_stations/station_122_nasser_al_majed.jpg",
+      "description": "Listen to Quran recitation by Nasser Al-Majed with a calm, clear voice for daily worship and peaceful listening.",
+      "frequency": "FM 96.121"
+    },
+    {
+      "id": 122,
+      "name": "FM- Haitham Al-Jadani",
+      "nameAr": "إذاعة هيثم الجدعاني",
+      "streamUrl": "https://backup.qurango.net/radio/hitham_aljadani",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150537/radio_stations/station_123_haitham_al_jadani.jpg",
+      "description": "Stream Quran recitation by Haitham Al-Jadani with clear tajwid and a steady pace in high-quality audio.",
+      "frequency": "FM 96.122"
+    },
+    {
+      "id": 123,
+      "name": "FM- Ahmad Khalil Shaheen",
+      "nameAr": "إذاعة أحمد خليل شاهين",
+      "streamUrl": "https://backup.qurango.net/radio/ahmad_shaheen",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150537/radio_stations/station_124_ahmad_khalil_shahin.jpg",
+      "description": "Listen to Quran recitation by Ahmad Khalil Shaheen with a traditional style and clear streaming audio for devotion.",
+      "frequency": "FM 96.123"
+    },
+    {
+      "id": 124,
+      "name": "FM- Abdullah Al-Mousa",
+      "nameAr": "إذاعة عبدالله الموسى",
+      "streamUrl": "https://backup.qurango.net/radio/abdullah_almousa",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150538/radio_stations/station_125_abdullah_al_mousa.jpg",
+      "description": "Stream Quran recitation by Abdullah Al-Mousa with a calm, clear masjid tone ideal for daily worship and reflection.",
+      "frequency": "FM 96.124"
+    },
+    {
+      "id": 125,
+      "name": "FM- Abdullah Al-Khalaf",
+      "nameAr": "إذاعة عبدالله الخلف",
+      "streamUrl": "https://backup.qurango.net/radio/abdullah_alkhalaf",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150539/radio_stations/station_126_abdullah_al_khalaf.jpg",
+      "description": "Listen to Quran recitation by Abdullah Al-Khalaf in continuous streaming audio for calm, worship, and daily remembrance.",
+      "frequency": "FM 96.125"
+    },
+    {
+      "id": 126,
+      "name": "Short Quran Recitations Radio",
+      "nameAr": "-تراتيل قصيرة متميزة-",
+      "streamUrl": "https://backup.qurango.net/radio/tarateel",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Short Recitations",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150539/radio_stations/station_127_short_tarateel.jpg",
+      "description": "Stream short, standout Quran recitations—perfect for quick listening, commuting, daily reminders, and reflection.",
+      "frequency": "FM 96.126"
+    },
+    {
+      "id": 127,
+      "name": "FM- Majed Al-Zamel",
+      "nameAr": "إذاعة ماجد الزامل",
+      "streamUrl": "https://backup.qurango.net/radio/majed_alzamel",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150540/radio_stations/station_143_majed_al_zamil.jpg",
+      "description": "Listen to Quran recitation by Majed Al-Zamel with a calm style and clear tajwid in continuous streaming audio.",
+      "frequency": "FM 96.127"
+    },
+    {
+      "id": 128,
+      "name": "FM- Bandar Balilah",
+      "nameAr": "إذاعة بندر بليلة",
+      "streamUrl": "https://backup.qurango.net/radio/bandar_balilah",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150544/radio_stations/station_221_bandar_baleelah.jpg",
+      "description": "Stream Quran recitation by Bandar Balilah with a soft, clear masjid tone ideal for worship, calm, and reflection.",
+      "frequency": "FM 96.128"
+    },
+    {
+      "id": 129,
+      "name": "FM- Nasser Al-Osfor",
+      "nameAr": "إذاعة ناصر العصفور",
+      "streamUrl": "https://backup.qurango.net/radio/nasser_alosfor",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Kuwait",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150545/radio_stations/station_252_nasser_al_asfoor.jpg",
+      "description": "Listen to Quran recitation by Nasser Al-Osfor with a calm, clear style for daily listening and worship.",
+      "frequency": "FM 96.129"
+    },
+    {
+      "id": 130,
+      "name": "FM- Muhammad Ayyub (Special Recitation)",
+      "nameAr": "إذاعة محمد أيوب - قراءة مميزة-",
+      "streamUrl": "https://backup.qurango.net/radio/ayyoub2",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Special Edition",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150546/radio_stations/station_265_muhammad_ayyub_special.jpg",
+      "description": "Stream a special selection of Muhammad Ayyub’s Quran recitations—clear tajwid, balanced tone, and calm pacing.",
+      "frequency": "FM 96.130"
+    },
+    {
+      "id": 131,
+      "name": "FM- Ahmad Deban",
+      "nameAr": "إذاعة أحمد ديبان",
+      "streamUrl": "https://backup.qurango.net/radio/ahmad_deban",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Syria",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150547/radio_stations/station_269_ahmad_deban.jpg",
+      "description": "Listen to Quran recitation by Ahmad Deban with a clear, soothing delivery and stable online streaming audio.",
+      "frequency": "FM 96.131"
+    },
+    {
+      "id": 132,
+      "name": "FM- Muhammad Abu Sneineh",
+      "nameAr": "أذاعة محمد أبوسنينة",
+      "streamUrl": "https://backup.qurango.net/radio/sneineh",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Palestine",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150547/radio_stations/station_278_mohammad_abu_snineh.jpg",
+      "description": "Stream Quran recitation by Muhammad Abu Sneineh with a calm, heartfelt style for daily worship and reflection.",
+      "frequency": "FM 96.132"
+    },
+    {
+      "id": 133,
+      "name": "FM- Muhammad Al-Amin Qeniwa",
+      "nameAr": "إذاعة محمد الأمين قنيوة",
+      "streamUrl": "https://backup.qurango.net/radio/qeniwa",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Libya",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150548/radio_stations/station_279_mohammad_al_amine_qaniwa.jpg",
+      "description": "Listen to Quran recitation by Muhammad Al-Amin Qeniwa with a clear tone and steady pacing in streaming audio.",
+      "frequency": "FM 96.133"
+    },
+    {
+      "id": 134,
+      "name": "FM- Abdulrahman Al-Shahhat",
+      "nameAr": "إذاعة عبدالرحمن الشحات",
+      "streamUrl": "https://backup.qurango.net/radio/a_alshahhat",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Egypt",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150549/radio_stations/station_291_abdulrahman_al_shehat.jpg",
+      "description": "Stream Quran recitation by Abdulrahman Al-Shahhat with a traditional Egyptian style and clear tajwid in audio.",
+      "frequency": "FM 96.134"
+    },
+    {
+      "id": 135,
+      "name": "FM- Abdulaziz Suheim",
+      "nameAr": "عبدالعزيز سحيم",
+      "streamUrl": "https://backup.qurango.net/radio/a_sheim",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150550/radio_stations/station_311_abdulaziz_suheim.jpg",
+      "description": "Listen to Quran recitation by Abdulaziz Suheim in continuous streaming audio for calm, worship, and daily remembrance.",
+      "frequency": "FM 96.135"
+    },
+    {
+      "id": 136,
+      "name": "Ayat Al-Sakeenah Radio (Verses of Tranquility)",
+      "nameAr": "آيات السكينة",
+      "streamUrl": "https://backup.qurango.net/radio/sakeenah",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran",
+        "Spiritual",
+        "Tranquility",
+        "Islamic"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150312/radio_stations/station_10906_ayat_al_sakeena.jpg",
+      "description": "Stream Ayat Al-Sakeenah—selected Quran verses about tranquility and comfort, ideal for calming the heart and mind.",
+      "frequency": "FM 96.136"
+    },
+    {
+      "id": 137,
+      "name": "Islamic Stories Radio — Lives of the Sahabah & Tabi'een",
+      "nameAr": "---إذاعة صور من حياة الصحابة والتابعين رضوان الله عليهم---",
+      "streamUrl": "https://backup.qurango.net/radio/sahabah",
+      "streamFormat": "unknown",
+      "genre": [
+        "Islamic Stories",
+        "History",
+        "Islamic Education"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150317/radio_stations/station_10907_sahaba_stories.jpg",
+      "description": "Listen to inspiring audio stories from the lives of the Sahabah and Tabi'een—faith lessons, character, and history.",
+      "frequency": "FM 96.137"
+    },
+    {
+      "id": 138,
+      "name": "FM- The Concise Tafsir (Mukhtasar)",
+      "nameAr": "المختصر في تفسير القرآن الكريم",
+      "streamUrl": "https://backup.qurango.net/radio/mukhtasartafsir",
+      "streamFormat": "unknown",
+      "genre": [
+        "Tafsir",
+        "Islamic Education",
+        "Quran"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150320/radio_stations/station_10908_mukhtasar_tafsir.jpg",
+      "description": "Stream concise Quran Tafsir (Mukhtasar) audio—clear summaries to understand meanings, lessons, and guidance.",
+      "frequency": "FM 96.138"
+    },
+    {
+      "id": 139,
+      "name": "Morning Adhkar Radio",
+      "nameAr": "أذكار الصباح",
+      "streamUrl": "https://backup.qurango.net/radio/athkar_sabah",
+      "streamFormat": "unknown",
+      "genre": [
+        "Adhkar",
+        "Dua",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150321/radio_stations/station_10910_adhkar_al_sabah.jpg",
+      "description": "Listen to Morning Adhkar (daily remembrances) in audio—perfect for starting the day with dhikr and calm.",
+      "frequency": "FM 96.139"
+    },
+    {
+      "id": 140,
+      "name": "Evening Adhkar Radio",
+      "nameAr": "أذكار المساء",
+      "streamUrl": "https://backup.qurango.net/radio/athkar_masa",
+      "streamFormat": "unknown",
+      "genre": [
+        "Adhkar",
+        "Dua",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150322/radio_stations/station_10911_adhkar_al_masa.jpg",
+      "description": "Stream Evening Adhkar audio—daily remembrances for peace, protection, and reflection at the end of the day.",
+      "frequency": "FM 96.140"
+    },
+    {
+      "id": 141,
+      "name": "Seerah Radio — In the Shade of the Prophetic Biography (400 Episodes)",
+      "nameAr": "في ظلال السيرة النبوية - 400 حلقة عن سيرة نبينا محمد صلى الله عليه وسلم",
+      "streamUrl": "https://backup.qurango.net/radio/fi_zilal_alsiyra",
+      "streamFormat": "unknown",
+      "genre": [
+        "Seerah",
+        "Islamic Education",
+        "Lectures"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150541/radio_stations/station_21118_seerah_nabawiyyah.jpg",
+      "description": "Listen to a 400-episode Seerah series covering the life of Prophet Muhammad (peace be upon him) in audio format.",
+      "frequency": "FM 96.141"
+    },
+    {
+      "id": 142,
+      "name": "Seerah Radio — The Concise Prophetic Biography",
+      "nameAr": "المختصر في السيرة النبوية",
+      "streamUrl": "https://backup.qurango.net/radio/almukhtasar_fi_alsiyra",
+      "streamFormat": "unknown",
+      "genre": [
+        "Seerah",
+        "Islamic Education",
+        "Lectures"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150542/radio_stations/station_21119_seerah_abridged.jpg",
+      "description": "Stream a concise Seerah audio series—clear, accessible lessons from the life of Prophet Muhammad (peace be upon him).",
+      "frequency": "FM 96.142"
+    },
+    {
+      "id": 143,
+      "name": "Islamic Fiqh Radio — Selected Jurisprudential Choices (Ibn Baz)",
+      "nameAr": "كتاب الاختيارات الفقهية في مسائل العبادات والمعاملات",
+      "streamUrl": "https://backup.qurango.net/radio/alaikhtiarat_alfiqhayh_bin_baz",
+      "streamFormat": "unknown",
+      "genre": [
+        "Fiqh",
+        "Islamic Education",
+        "Lectures"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150543/radio_stations/station_21120_fiqh_ikhtiyarat.jpg",
+      "description": "Listen to Islamic fiqh lessons from Ibn Baz’s selected jurisprudential choices covering worship and transactions in audio.",
+      "frequency": "FM 96.143"
+    },
+    {
+      "id": 144,
+      "name": "Quran Tafsir Radio — Summary of Tafsir Al-Tabari",
+      "nameAr": "تفسير القران الكريم-الخلاصة من تفسير الطبري",
+      "streamUrl": "https://backup.qurango.net/radio/tabri",
+      "streamFormat": "unknown",
+      "genre": [
+        "Tafsir",
+        "Islamic Education",
+        "Quran"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150543/radio_stations/station_21121_tafsir_al_tabari.jpg",
+      "description": "Stream an audio summary of Tafsir Al-Tabari—meaning-focused Quran explanation for learning and reflection.",
+      "frequency": "FM 96.144"
+    },
+    {
+      "id": 145,
+      "name": "FM- Saleh Al-Habdan",
+      "nameAr": "صالح الهبدان",
+      "streamUrl": "https://backup.qurango.net/radio/saleh_alhabdan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150290/radio_stations/station_109042_saleh_al_habdan.jpg",
+      "description": "Listen to Quran recitation by Saleh Al-Habdan with clear tajwid and steady pacing in continuous streaming audio.",
+      "frequency": "FM 96.145"
+    },
+    {
+      "id": 146,
+      "name": "Quran Translation (Urdu) — AbdulBasit AbdulSamad",
+      "nameAr": "ترجمة معاني القرآن باللغة الأوردية - عبدالباسط عبدالصمد",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_urdu_basit",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Urdu",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150291/radio_stations/station_109043_translation_urdu_abdulbasit.jpg",
+      "description": "Listen to Urdu translation of Quran meanings alongside recitation—an easy audio way to understand the message.",
+      "frequency": "FM 96.146"
+    },
+    {
+      "id": 147,
+      "name": "Quran Translation (Spanish)",
+      "nameAr": "ترجمة معاني القرآن باللغة الأسبانية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_spanish_afs",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Spanish",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150292/radio_stations/station_109044_translation_spanish_mishari.jpg",
+      "description": "Stream Spanish translation of Quran meanings in audio—ideal for learners seeking understanding and reflection.",
+      "frequency": "FM 96.147"
+    },
+    {
+      "id": 148,
+      "name": "Quran Translation (Albanian)",
+      "nameAr": "ترجمة معاني القرآن باللغة الألبانية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_albanian",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Albanian",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150293/radio_stations/station_109045_translation_albanian.jpg",
+      "description": "Listen to Albanian translation of Quran meanings in audio—clear explanations for understanding and daily reflection.",
+      "frequency": "FM 96.148"
+    },
+    {
+      "id": 149,
+      "name": "Quran Translation (German)",
+      "nameAr": "ترجمة معاني القرآن باللغة الألمانية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_german",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "German",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150293/radio_stations/station_109046_translation_german.jpg",
+      "description": "Stream German translation of Quran meanings—learn, reflect, and follow along through simple audio listening.",
+      "frequency": "FM 96.149"
+    },
+    {
+      "id": 150,
+      "name": "Quran Translation (Tamazight / Amazigh)",
+      "nameAr": "ترجمة معاني القرآن باللغة الأمازيغية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_tamazight",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Tamazight",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150294/radio_stations/station_109047_translation_amazigh.jpg",
+      "description": "Listen to Tamazight (Amazigh) translation of Quran meanings in audio for understanding and reflection.",
+      "frequency": "FM 96.150"
+    },
+    {
+      "id": 151,
+      "name": "Quran Translation (Urdu) — Al-Sudais & Al-Shuraim",
+      "nameAr": "ترجمة معاني القرآن باللغة الأوردية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_urdu_sds_shur",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Urdu",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150295/radio_stations/station_109048_translation_urdu_saud_sudais.jpg",
+      "description": "Stream Urdu translation of Quran meanings (version stream) for easy listening, understanding, and daily reflection.",
+      "frequency": "FM 96.151"
+    },
+    {
+      "id": 152,
+      "name": "Quran Translation (Urdu) — Al-Minshawi",
+      "nameAr": "ترجمة معاني القرآن باللغة الأوردية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_urdu_minsh",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Urdu",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150295/radio_stations/station_109049_translation_urdu_menshawi.jpg",
+      "description": "Listen to Urdu translation of Quran meanings (Al-Minshawi stream) in audio for learning and spiritual reflection.",
+      "frequency": "FM 96.152"
+    },
+    {
+      "id": 153,
+      "name": "Quran Translation (English) — AbdulBasit",
+      "nameAr": "ترجمة معاني القرآن باللغة الإنجليزية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_english_basit",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "English",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150296/radio_stations/station_109050_translation_english_abdulbasit.jpg",
+      "description": "Stream English translation of Quran meanings alongside recitation—ideal for understanding, study, and daily listening.",
+      "frequency": "FM 96.153"
+    },
+    {
+      "id": 154,
+      "name": "Quran Translation (English) — Basfar",
+      "nameAr": "ترجمة معاني القرآن باللغة الإنجليزية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_english_bsfr",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "English",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150297/radio_stations/station_109051_translation_english_basfar.jpg",
+      "description": "Listen to English translation of Quran meanings (Basfar stream) in audio—simple, clear understanding for listeners.",
+      "frequency": "FM 96.154"
+    },
+    {
+      "id": 155,
+      "name": "Quran Translation (English) — Walk-through Translation",
+      "nameAr": "ترجمة معاني القرآن باللغة الإنجليزية -ترجمة والك-",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_english_walk_basit",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "English",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150297/radio_stations/station_109052_translation_english_walk.jpg",
+      "description": "Stream an English walk-through translation of Quran meanings—ideal for guided listening, learning, and reflection.",
+      "frequency": "FM 96.155"
+    },
+    {
+      "id": 156,
+      "name": "Quran Translation (Portuguese)",
+      "nameAr": "ترجمة معاني القرآن باللغة البرتغالية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_portuguese",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Portuguese",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150298/radio_stations/station_109053_translation_portuguese.jpg",
+      "description": "Listen to Portuguese translation of Quran meanings in audio—learn the message with easy, continuous streaming.",
+      "frequency": "FM 96.156"
+    },
+    {
+      "id": 157,
+      "name": "Quran Translation (Bosnian)",
+      "nameAr": "ترجمة معاني القرآن باللغة البوسنية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_bosnia",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Bosnian",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150299/radio_stations/station_109054_translation_bosnian.jpg",
+      "description": "Stream Bosnian translation of Quran meanings—clear audio for understanding, learning, and daily spiritual reflection.",
+      "frequency": "FM 96.157"
+    },
+    {
+      "id": 158,
+      "name": "Quran Translation (Turkish)",
+      "nameAr": "ترجمة معاني القرآن باللغة التركية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_turkish",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Turkish",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150300/radio_stations/station_109055_translation_turkish.jpg",
+      "description": "Listen to Turkish translation of Quran meanings in audio—ideal for learners who prefer listening and reflection.",
+      "frequency": "FM 96.158"
+    },
+    {
+      "id": 159,
+      "name": "Quran Translation (Russian)",
+      "nameAr": "ترجمة معاني القرآن باللغة الروسية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_Russia",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Russian",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150300/radio_stations/station_109056_translation_russian.jpg",
+      "description": "Stream Russian translation of Quran meanings in audio—easy listening for understanding, learning, and daily reminders.",
+      "frequency": "FM 96.159"
+    },
+    {
+      "id": 160,
+      "name": "Quran Translation (Chinese)",
+      "nameAr": "ترجمة معاني القرآن باللغة الصينية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_chinese",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Chinese",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150301/radio_stations/station_109057_translation_chinese.jpg",
+      "description": "Listen to Chinese translation of Quran meanings in audio—simple streaming for learning, understanding, and reflection.",
+      "frequency": "FM 96.160"
+    },
+    {
+      "id": 161,
+      "name": "Quran Translation (Persian / Farsi)",
+      "nameAr": "ترجمة معاني القرآن باللغة الفارسية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_farsi",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Farsi",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150302/radio_stations/station_109058_translation_persian.jpg",
+      "description": "Stream Persian (Farsi) translation of Quran meanings in audio—ideal for understanding and daily spiritual listening.",
+      "frequency": "FM 96.161"
+    },
+    {
+      "id": 162,
+      "name": "Quran Translation (French)",
+      "nameAr": "ترجمة معاني القرآن باللغة الفرنسية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_french",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "French",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150311/radio_stations/station_109069_translation_french_2.jpg",
+      "description": "Listen to French translation of Quran meanings in audio—clear, continuous streaming for understanding and reflection.",
+      "frequency": "FM 96.162"
+    },
+    {
+      "id": 163,
+      "name": "Quran Translation (Kurdish)",
+      "nameAr": "ترجمة معاني القرآن باللغة الكردية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_kurdish",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Kurdish",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150304/radio_stations/station_109060_translation_kurdish.jpg",
+      "description": "Stream Kurdish translation of Quran meanings in audio—ideal for understanding, learning, and daily listening.",
+      "frequency": "FM 96.163"
+    },
+    {
+      "id": 164,
+      "name": "Quran Translation (Korean)",
+      "nameAr": "ترجمة معاني القرآن باللغة الكورية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_Korean",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Korean",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150305/radio_stations/station_109061_translation_korean.jpg",
+      "description": "Listen to Korean translation of Quran meanings in audio—easy streaming for learning, understanding, and reflection.",
+      "frequency": "FM 96.164"
+    },
+    {
+      "id": 165,
+      "name": "Quran Translation (Hungarian)",
+      "nameAr": "ترجمة معاني القرآن باللغة المجرية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_hungarian",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Hungarian",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150306/radio_stations/station_109062_translation_hungarian.jpg",
+      "description": "Stream Hungarian translation of Quran meanings in audio—ideal for learners who prefer listening and reflection.",
+      "frequency": "FM 96.165"
+    },
+    {
+      "id": 166,
+      "name": "Quran Translation (Greek)",
+      "nameAr": "ترجمة معاني القرآن باللغة اليونانية",
+      "streamUrl": "https://backup.qurango.net/radio/translation_quran_greek",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Greek",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150306/radio_stations/station_109063_translation_greek.jpg",
+      "description": "Listen to Greek translation of Quran meanings in audio—clear streaming for understanding, learning, and reflection.",
+      "frequency": "FM 96.166"
+    },
+    {
+      "id": 167,
+      "name": "Surah Al-Mulk Radio",
+      "nameAr": "سورة الملك",
+      "streamUrl": "https://backup.qurango.net/radio/Surah_Al-Mulk",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Surah Al-Mulk",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150307/radio_stations/station_109064_surah_al_mulk.jpg",
+      "description": "Stream Surah Al-Mulk in audio—perfect for nightly listening, reminders, and consistent spiritual practice.",
+      "frequency": "FM 96.167"
+    },
+    {
+      "id": 168,
+      "name": "Islamic Radio — Virtues of Ramadan",
+      "nameAr": "فضل شهر رمضان",
+      "streamUrl": "https://backup.qurango.net/radio/ramadan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Ramadan",
+        "Islamic Education",
+        "Lectures",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150308/radio_stations/station_109065_virtue_ramadan.jpg",
+      "description": "Listen to audio about the virtues of Ramadan—lessons, reminders, and inspiration for worship, fasting, and character.",
+      "frequency": "FM 96.168"
+    },
+    {
+      "id": 169,
+      "name": "Quran Translation (Hausa)",
+      "nameAr": "ترجمة معاني القرآن باللغة الهوسا",
+      "streamUrl": "https://backup.qurango.net/radio/Translation_Quran_Hausa",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Translation",
+        "Hausa",
+        "Islamic Education",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150308/radio_stations/station_109066_translation_hausa.jpg",
+      "description": "Stream Hausa translation of Quran meanings in audio—ideal for learning, understanding, and daily spiritual listening.",
+      "frequency": "FM 96.169"
+    },
+    {
+      "id": 170,
+      "name": "Translation of Quran Meanings باللغة الفارسية - أهل القرآن-",
+      "nameAr": "ترجمة معاني القرآن باللغة الفارسية - أهل القرآن-",
+      "streamUrl": "https://backup.qurango.net/radio/farsi-trans",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran",
+        "Islamic",
+        "Radio"
+      ],
+      "language": "Arabic",
+      "country": "Multiple",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150309/radio_stations/station_109067_translation_persian_ahluquran.jpg",
+      "frequency": "FM 96.170"
+    },
+    {
+      "id": 171,
+      "name": "تدبر Meanings القرآن باللغة الفارسية - أهل القرآن-",
+      "nameAr": "تدبر معاني القرآن باللغة الفارسية - أهل القرآن-",
+      "streamUrl": "https://backup.qurango.net/radio/farsi-tadabor",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran",
+        "Islamic",
+        "Radio"
+      ],
+      "language": "Arabic",
+      "country": "Multiple",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150310/radio_stations/station_109068_tadabbur_persian_ahluquran.jpg",
+      "frequency": "FM 96.171"
+    },
+    {
+      "id": 172,
+      "name": "Translation of Quran Meanings باللغة الفرنسية",
+      "nameAr": "ترجمة معاني القرآن باللغة الفرنسية",
+      "streamUrl": "https://backup.qurango.net/radio/mokhtasr-french",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran",
+        "Islamic",
+        "Radio"
+      ],
+      "language": "Arabic",
+      "country": "Multiple",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150311/radio_stations/station_109069_translation_french_2.jpg",
+      "frequency": "FM 96.172"
+    },
+    {
+      "id": 173,
+      "name": "Hadith Radio — Sahih Muslim",
+      "nameAr": "صحيح مسلم",
+      "streamUrl": "https://backup.qurango.net/radio/saheh-muslim",
+      "streamFormat": "unknown",
+      "genre": [
+        "Hadith",
+        "Islamic Education",
+        "Lectures"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150312/radio_stations/station_109070_sahih_muslim.jpg",
+      "description": "Listen to Sahih Muslim in audio—authentic hadith for learning, reminders, and strengthening Islamic knowledge daily.",
+      "frequency": "FM 96.173"
+    },
+    {
+      "id": 174,
+      "name": "Hadith Radio — Sahih Al-Bukhari",
+      "nameAr": "صحيح البخاري",
+      "streamUrl": "https://backup.qurango.net/radio/saheh-bokharee",
+      "streamFormat": "unknown",
+      "genre": [
+        "Hadith",
+        "Islamic Education",
+        "Lectures"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150313/radio_stations/station_109071_sahih_bukhari.jpg",
+      "description": "Stream Sahih Al-Bukhari audio—authentic hadith collection for daily learning, reflection, and Islamic understanding.",
+      "frequency": "FM 96.174"
+    },
+    {
+      "id": 175,
+      "name": "Islamic Stories Radio — Stories of the Prophets",
+      "nameAr": "***قصص الأنبياء***",
+      "streamUrl": "https://backup.qurango.net/radio/alanbiya",
+      "streamFormat": "unknown",
+      "genre": [
+        "Islamic Stories",
+        "Prophets",
+        "Islamic Education"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150314/radio_stations/station_109073_stories_prophets.jpg",
+      "description": "Listen to Stories of the Prophets in audio—faith-filled narratives, lessons, and reminders for all ages.",
+      "frequency": "FM 96.175"
+    },
+    {
+      "id": 176,
+      "name": "Hadith & Ethics Radio — Riyadh As-Salihin",
+      "nameAr": "رياض الصالحين",
+      "streamUrl": "https://backup.qurango.net/radio/riyad",
+      "streamFormat": "unknown",
+      "genre": [
+        "Hadith",
+        "Islamic Education",
+        "Ethics"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150315/radio_stations/station_109077_gardens_righteous.jpg",
+      "description": "Stream Riyadh As-Salihin in audio—hadith on manners, worship, and character for daily reminders and growth.",
+      "frequency": "FM 96.176"
+    },
+    {
+      "id": 177,
+      "name": "FM- Abdullah Al-Bu'ayjan",
+      "nameAr": "عبدالله البعيجان",
+      "streamUrl": "https://backup.qurango.net/radio/buajan",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150315/radio_stations/station_109078_abdullah_al_baijan.jpg",
+      "description": "Listen to Quran recitation by Abdullah Al-Bu'ayjan with a calm masjid tone and clear tajwid in streaming audio.",
+      "frequency": "FM 96.177"
+    },
+    {
+      "id": 178,
+      "name": "FM- Ahmad Talib Bin Humaid",
+      "nameAr": "أحمد طالب بن حميد",
+      "streamUrl": "https://backup.qurango.net/radio/a_binhameed",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150316/radio_stations/station_109079_ahmad_taleb_bin_hamid.jpg",
+      "description": "Stream Quran recitation by Ahmad Talib Bin Humaid with clear tajwid and a steady pace for daily worship and calm.",
+      "frequency": "FM 96.178"
+    },
+    {
+      "id": 179,
+      "name": "Quran Studies Radio — Ghareeb Al-Quran (Uncommon Words)",
+      "nameAr": "تفسير غريب القرآن",
+      "streamUrl": "https://backup.qurango.net/radio/gareeb-quran",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Studies",
+        "Tafsir",
+        "Islamic Education"
+      ],
+      "language": "Arabic",
+      "country": "International",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150317/radio_stations/station_109080_tafsir_ghareeb.jpg",
+      "description": "Listen to explanations of uncommon Quranic words (Ghareeb Al-Quran) in audio—great for deeper understanding.",
+      "frequency": "FM 96.179"
+    },
+    {
+      "id": 180,
+      "name": "FM- Badr Al-Turki",
+      "nameAr": "بدر التركي",
+      "streamUrl": "https://backup.qurango.net/radio/bader",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Saudi Arabia",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150318/radio_stations/station_109081_badr_al_turki.jpg",
+      "description": "Stream Quran recitation by Badr Al-Turki with clear tajwid and a calm tone for daily listening and spiritual focus.",
+      "frequency": "FM 96.180"
+    },
+    {
+      "id": 181,
+      "name": "FM- Hazza Al-Balushi",
+      "nameAr": "هزاع البلوشي",
+      "streamUrl": "https://backup.qurango.net/radio/hazza",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "language": "Arabic",
+      "country": "Oman",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150319/radio_stations/station_109082_hazza_al_balushi.jpg",
+      "description": "Listen to Quran recitation by Hazza Al-Balushi with a gentle, emotional style ideal for reflection and calm listening.",
+      "frequency": "FM 96.181"
+    },
+    {
+      "id": 182,
+      "name": "Translation of Quran Meanings باللغة الإجليزية ( المختصر )",
+      "nameAr": "ترجمة معاني القرآن باللغة الإجليزية ( المختصر )",
+      "streamUrl": "http://backup.qurango.net/radio/mokhtasr-english",
+      "streamFormat": "unknown",
+      "genre": [
+        "Quran",
+        "Islamic",
+        "Radio"
+      ],
+      "language": "Arabic",
+      "country": "Multiple",
+      "status": "active",
+      "lastChecked": "2025-12-06T16:15:00Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772150319/radio_stations/station_109083_translation_english_abridged.jpg",
+      "frequency": "FM 96.182"
+    },
+    {
+      "name": "FM- Sayed Ramadan",
+      "nameAr": "إذاعة سيد رمضان",
+      "description": "Listen to Quran recitation by Sayed Ramadan with a calm, steady delivery perfect for daily listening and spiritual focus.",
+      "country": "Egypt",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/sayed_ramadan",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094224/radio_stations_v2/radio_station_025.jpg",
+      "id": 183,
+      "frequency": "FM 96.183"
+    },
+    {
+      "name": "FM- Sherzad Abdul Rahman Taher",
+      "nameAr": "إذاعة شيرزاد عبدالرحمن طاهر",
+      "description": "Stream Quran recitation by Sherzad Abdul Rahman Taher in clear audio for peaceful listening and daily devotion.",
+      "country": "Iraq",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/shirzad_abdul_rahman_taher",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094225/radio_stations_v2/radio_station_026.jpg",
+      "id": 184,
+      "frequency": "FM 96.184"
+    },
+    {
+      "name": "FM- Saber Abdul Hakam",
+      "nameAr": "إذاعة صابر عبدالحكم",
+      "description": "Enjoy Quran recitation by Saber Abdul Hakam with a gentle, reverent style ideal for reflection and worship.",
+      "country": "Egypt",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/saber_abdul_hakam",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094225/radio_stations_v2/radio_station_027.jpg",
+      "id": 185,
+      "frequency": "FM 96.185"
+    },
+    {
+      "name": "FM- Saleh Al-Sahood",
+      "nameAr": "إذاعة صالح الصهود",
+      "description": "Stream Quran recitation by Saleh Al-Sahood in high-quality audio for daily listening, calm, and spiritual focus.",
+      "country": "Saudi Arabia",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/saleh_alsahood",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772234763/radio_covers/24_saleh_alsahood.jpg",
+      "id": 186,
+      "frequency": "FM 96.186"
+    },
+    {
+      "name": "FM- Saleh Al-Habdan",
+      "nameAr": "إذاعة صالح الهبدان",
+      "description": "Listen to Quran recitation by Saleh Al-Habdan with a peaceful delivery, perfect for reflection and daily worship.",
+      "country": "Saudi Arabia",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/saleh_al_habdan",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772234764/radio_covers/25_saleh_alhabdan.jpg",
+      "id": 187,
+      "frequency": "FM 96.187"
+    },
+    {
+      "name": "FM- Saleh Al-Fawzan",
+      "nameAr": "إذاعة صالح الفوزان",
+      "description": "Stream Quran recitation by Saleh Al-Fawzan in continuous audio for spiritual focus and daily remembrance.",
+      "country": "Saudi Arabia",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/saleh_alfawzan",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772234765/radio_covers/26_saleh_alfawzan.jpg",
+      "id": 188,
+      "frequency": "FM 96.188"
+    },
+    {
+      "name": "FM- Tariq Abdul Ghani Daob",
+      "nameAr": "إذاعة طارق عبدالغني دعوب",
+      "description": "Listen to Quran recitation by Tariq Abdul Ghani Daob in smooth streaming audio for daily worship and calm.",
+      "country": "Libya",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/tariq_abdulgani_daoub",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1772234769/radio_covers/30_tariq_daob.jpg",
+      "id": 189,
+      "frequency": "FM 96.189"
+    },
+    {
+      "name": "FM- Adel Al-Kalbani",
+      "nameAr": "إذاعة عادل الكلباني",
+      "description": "Stream Quran recitation by Adel Al-Kalbani with a strong, resonant voice perfect for daily listening and reflection.",
+      "country": "Saudi Arabia",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/adel_alkalbani",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094280/radio_stations_v2/radio_station_091.jpg",
+      "id": 190,
+      "frequency": "FM 96.190"
+    },
+    {
+      "name": "FM- Adel Rayan",
+      "nameAr": "إذاعة عادل ريان",
+      "description": "Enjoy Quran recitation by Adel Rayan with a peaceful, heartfelt delivery ideal for worship and daily devotion.",
+      "country": "Saudi Arabia",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/adel_rayan",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094229/radio_stations_v2/radio_station_031.jpg",
+      "id": 191,
+      "frequency": "FM 96.191"
+    },
+    {
+      "name": "FM- Abdul Bari Al-Thubaity",
+      "nameAr": "إذاعة عبدالباري الثبيتي",
+      "description": "Stream Quran recitation by Abdul Bari Al-Thubaity in clear audio for spiritual focus and daily remembrance.",
+      "country": "Saudi Arabia",
+      "language": "Arabic",
+      "genre": [
+        "Quran Recitation",
+        "Islamic",
+        "Spiritual"
+      ],
+      "streamUrl": "https://backup.qurango.net/radio/abdulbari_althubaity",
+      "streamFormat": "unknown",
+      "status": "active",
+      "lastChecked": "2026-03-04T23:13:09Z",
+      "img": "https://res.cloudinary.com/dpuforqi8/image/upload/v1773094230/radio_stations_v2/radio_station_032.jpg",
+      "id": 192,
+      "frequency": "FM 96.192"
+    }
+  ],
+  "metadata": {
+    "apiVersion": "2.0.0",
+    "documentation": "https://github.com/uthumany/radio-api/blob/main/client/public/api/README.md",
+    "updateFrequency": "weekly",
+    "license": "CC0-1.0",
+    "sources": [
+      "https://mp3quran.net/api/v3/radios",
+      "https://www.holyquranradio.com",
+      "https://quranradiotafsir.com",
+      "https://www.islam2day.tv",
+      "https://voscast.com"
+    ]
   }
-]
+}
