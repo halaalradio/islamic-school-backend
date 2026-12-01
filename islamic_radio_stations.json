@@ -1,614 +1,716 @@
 [
   {
-    "id": 1,
-    "name": "Halaal Radio Afaan Oromoo Adama Ethiopia",
-    "url": "https://stream.zeno.fm/rqx24qj7offvv",
-    "category": "Afaan Oromoo"
+    "id": 25,
+    "name_om": "Afaan Arabaa fi Saayinsii Isaa (Alukah)",
+    "name_orig": "Alukah - Al-Lughtu Al-Arabiyyah wa Ulumiha Channel",
+    "url": "https://radio.alukah.net/arabiyyah",
+    "category": "Afaan Arabaa"
   },
   {
-    "id": 2,
-    "name": "Quran Radio Tafsir",
-    "url": "http://206.72.199.179:9992/stream?type=http&nocache=226921",
-    "category": "Tafsir"
+    "id": 45,
+    "name_om": "Aadaa fi Dhaala Arabaa (Alukah)",
+    "name_orig": "Alukah - Al-Adab wa Al-Turath Al-Araby Channel",
+    "url": "https://radio.alukah.net/aladab",
+    "category": "Aadaa fi Dhaala"
   },
   {
-    "id": 3,
-    "name": "تراتيل قصيرة متميزة",
-    "url": "http://live.mp3quran.net:9702/",
-    "category": "Quran"
-  },
-  {
-    "id": 4,
-    "name": "الرقية الشرعية",
-    "url": "http://live.mp3quran.net:9936/",
-    "category": "Ruqyah"
-  },
-  {
-    "id": 5,
-    "name": "الإذاعة العامة - اذاعة متنوعة لمختلف القراء",
-    "url": "https://qurango.net/radio/mix",
-    "category": "Quran"
-  },
-  {
-    "id": 6,
-    "name": "القارئ شيخ ابو بكر الشاطري",
-    "url": "http://live.mp3quran.net:9966",
-    "category": "Quran"
-  },
-  {
-    "id": 7,
-    "name": "أحمد خضر الطرابلسي - رواية قالون عن نافع",
-    "url": "http://live.mp3quran.net:9924/",
-    "category": "Quran"
-  },
-  {
-    "id": 8,
-    "name": "إبراهيم الأخضر - رواية حفص عن عاصم",
-    "url": "http://live.mp3quran.net:9946/",
-    "category": "Quran"
-  },
-  {
-    "id": 9,
-    "name": "أحمد الطرابلسي - رواية حفص عن عاصم",
-    "url": "http://live.mp3quran.net:9926/",
-    "category": "Quran"
+    "id": 92,
+    "name_om": "Ahmada Aamir - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "أحمد عامر - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/ahmed_amer",
+    "category": "Quraana"
   },
   {
     "id": 10,
-    "name": "أحمد الحواشي - رواية حفص عن عاصم",
+    "name_om": "Ahmada Al-Hawaashii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "أحمد الحواشي - رواية حفص عن عاصم",
     "url": "http://live.mp3quran.net:9928/",
-    "category": "Quran"
+    "category": "Quraana"
   },
   {
-    "id": 11,
-    "name": "ماهر المعيقلي - رواية حفص عن عاصم",
-    "url": "http://live.mp3quran.net:9932/",
-    "category": "Quran"
+    "id": 90,
+    "name_om": "Ahmada Diibaan - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "أحمد ديبان - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/ahmad_deban",
+    "category": "Quraana"
   },
   {
-    "id": 12,
-    "name": "Miraath's Holy Quraan Radio",
-    "url": "http://radio.al7eah.net/8010/stream",
-    "category": "Quran"
+    "id": 91,
+    "name_om": "Ahmada Saabir - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "أحمد صابر - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/ahmad_saber",
+    "category": "Quraana"
   },
   {
-    "id": 13,
-    "name": "إذاعة السنة Radio Sunna",
-    "url": "http://andromeda.shoutca.st:8189/stream",
-    "category": "Sunnah"
+    "id": 9,
+    "name_om": "Ahmada Xaraabulsii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "أحمد الطرابلسي - رواية حفص عن عاصم",
+    "url": "http://live.mp3quran.net:9926/",
+    "category": "Quraana"
   },
   {
-    "id": 14,
-    "name": "Saudi Quran Station",
-    "url": "http://stream.radiojar.com/0tpy1h0kxtzuv",
-    "category": "Quran"
+    "id": 7,
+    "name_om": "Ahmada Khadir Xaraabulsii - Riwaayaa Qaaluun irraa Naafi'",
+    "name_orig": "أحمد خضر الطرابلسي - رواية قالون عن نافع",
+    "url": "http://live.mp3quran.net:9924/",
+    "category": "Quraana"
   },
   {
-    "id": 15,
-    "name": "Miraaths Holy Quraan Radio",
-    "url": "https://radio.al7eah.net/8010/stream",
-    "category": "Quran"
+    "id": 58,
+    "name_om": "Ahmada Nu'eyni' - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "أحمد نعينع - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/ahmad_nauina",
+    "category": "Quraana"
   },
   {
-    "id": 16,
-    "name": "UFM Radio",
-    "url": "http://stream.ufmradio.com:8000/",
-    "category": "Radio"
-  },
-  {
-    "id": 17,
-    "name": "ياسر الدوسري - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/yasser_aldosari",
-    "category": "Quran"
-  },
-  {
-    "id": 18,
-    "name": "عبدالباسط عبدالصمد - رواية حفص عن عاصم - المصحف المجود",
-    "url": "https://qurango.net/radio/abdulbasit_abdulsamad_mojawwad",
-    "category": "Quran"
-  },
-  {
-    "id": 19,
-    "name": "Alukah - Al-Quran Al-Karim Channel",
-    "url": "https://radio.alukah.net/quran",
-    "category": "Quran"
-  },
-  {
-    "id": 20,
-    "name": "سعد الغامدي - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/saad_alghamdi",
-    "category": "Quran"
-  },
-  {
-    "id": 21,
-    "name": "محمد صديق المنشاوي - رواية حفص عن عاصم - المصحف المجود",
-    "url": "https://qurango.net/radio/mohammed_siddiq_alminshawi_mojawwad",
-    "category": "Quran"
+    "id": 88,
+    "name_om": "Akram Al-Alaaqmii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "أكرم العلاقمي - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/akram_alalaqmi",
+    "category": "Quraana"
   },
   {
     "id": 22,
-    "name": "Alukah - Al-Aqidah wa Al-Tawhid Channel",
+    "name_om": "Aqidaa fi Towhiida (Alukah)",
+    "name_orig": "Alukah - Al-Aqidah wa Al-Tawhid Channel",
     "url": "https://radio.alukah.net/aqidah",
-    "category": "Aqidah"
+    "category": "Aqidaa"
   },
   {
-    "id": 23,
-    "name": "سعود الشريم - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/saud_alshuraim",
-    "category": "Quran"
+    "id": 101,
+    "name_om": "Aadil Rayyaan - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عادل ريان - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/adel_ryyan",
+    "category": "Quraana"
   },
   {
-    "id": 24,
-    "name": "Alukah - Al-Hadith Channel",
-    "url": "https://radio.alukah.net/hadith",
-    "category": "Hadith"
-  },
-  {
-    "id": 25,
-    "name": "Alukah - Al-Lughtu Al-Arabiyyah wa Ulumiha Channel",
-    "url": "https://radio.alukah.net/arabiyyah",
-    "category": "Arabic Language"
-  },
-  {
-    "id": 26,
-    "name": "Alukah - Al-Mar'ah Al-Muslimah Channel",
-    "url": "https://radio.alukah.net/almarah",
-    "category": "Islamic Lectures"
-  },
-  {
-    "id": 27,
-    "name": "فارس عباد",
-    "url": "https://Qurango.net/radio/fares_abbad",
-    "category": "Quran"
+    "id": 43,
+    "name_om": "Al-Zeyn Muhammad Ahmada - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "الزين محمد أحمد - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/alzain_mohammad_ahmad",
+    "category": "Quraana"
   },
   {
     "id": 28,
-    "name": "Alukah - Al-Suluk wa Al-Adab Al-Akhlaq Channel",
+    "name_om": "Amala Gaarii fi Naamusaa (Alukah)",
+    "name_orig": "Alukah - Al-Suluk wa Al-Adab Al-Akhlaq Channel",
     "url": "https://radio.alukah.net/assuluk",
-    "category": "Adab & Akhlaq"
+    "category": "Naamusaa"
   },
   {
-    "id": 29,
-    "name": "عبدالباسط عبدالصمد - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdulbasit_abdulsamad",
-    "category": "Quran"
+    "id": 48,
+    "name_om": "Alii Jaabir",
+    "name_orig": "علي جابر",
+    "url": "https://Qurango.net/radio/ali_jaber",
+    "category": "Quraana"
   },
   {
-    "id": 30,
-    "name": "إدريس أبكر - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/idrees_abkr",
-    "category": "Quran"
+    "id": 65,
+    "name_om": "Alii Hajjaaj Al-Suweysii",
+    "name_orig": "علي حجاج السويسي",
+    "url": "https://Qurango.net/radio/ali_hajjaj_alsouasi",
+    "category": "Quraana"
   },
   {
-    "id": 31,
-    "name": "عبدالباسط عبدالصمد - رواية ورش عن نافع",
-    "url": "https://Qurango.net/radio/abdulbasit_abdulsamad_warsh",
-    "category": "Quran"
+    "id": 62,
+    "name_om": "Alii ibnu Abdurrahmaan Al-Hudheyfii",
+    "name_orig": "علي بن عبدالرحمن الحذيفي",
+    "url": "https://Qurango.net/radio/ali_alhuthaifi",
+    "category": "Quraana"
   },
   {
-    "id": 32,
-    "name": "عبدالرحمن السديس - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdulrahman_alsudaes",
-    "category": "Quran"
+    "id": 44,
+    "name_om": "Beektota Gurguddoo / Ulamaa'ii (Alukah)",
+    "name_orig": "Alukah - Kibar Al-Ulama Channel",
+    "url": "https://radio.alukah.net/ulama",
+    "category": "Beektota"
   },
   {
-    "id": 33,
-    "name": "Alukah - Al-Hajj Channel",
-    "url": "https://radio.alukah.net/hajj",
-    "category": "Hajj"
+    "id": 46,
+    "name_om": "Dandeettiiwwan / Mahaaraa (Alukah)",
+    "name_orig": "Alukah - Al-Maharat Channel",
+    "url": "https://radio.alukah.net/maharat",
+    "category": "Dandeettii"
   },
   {
-    "id": 34,
-    "name": "Alukah - Al-Fikr wa Al-Ma'rifah Channel",
-    "url": "https://radio.alukah.net/alfikr",
-    "category": "Thought & Knowledge"
+    "id": 47,
+    "name_om": "Dr. Sa'd ibnu Abdullaah Al-Humayyid (Alukah)",
+    "name_orig": "Alukah - Dr Saad ibn Abdullah Al-Humayyid Channel",
+    "url": "https://radio.alukah.net/humayid",
+    "category": "Darsii Islaamaa"
+  },
+  {
+    "id": 51,
+    "name_om": "Dr. Khaalid ibnu Al-Jureeysii (Alukah)",
+    "name_orig": "Alukah - Dr Khalid ibn Al-Jeraisy Channel",
+    "url": "https://radio.alukah.net/aljeraisy",
+    "category": "Darsii Islaamaa"
+  },
+  {
+    "id": 27,
+    "name_om": "Faaris Abbaad",
+    "name_orig": "فارس عباد",
+    "url": "https://Qurango.net/radio/fares_abbad",
+    "category": "Quraana"
   },
   {
     "id": 35,
-    "name": "Alukah - Al-Fiqhiyyah Channel",
+    "name_om": "Fiqhi'ii / Seera Islaamaa (Alukah)",
+    "name_orig": "Alukah - Al-Fiqhiyyah Channel",
     "url": "https://radio.alukah.net/fiqhiyyah",
     "category": "Fiqh"
   },
   {
-    "id": 36,
-    "name": "Alukah - Al-Sirah Al-Nabawiyyah Channel",
-    "url": "https://radio.alukah.net/sirah",
-    "category": "Sirah"
-  },
-  {
     "id": 37,
-    "name": "Alukah - Al-Tarajim wa Al-Tarikh Al-Siyar Channel",
+    "name_om": "Seenaa fi Baayoojiraafii (Alukah)",
+    "name_orig": "Alukah - Al-Tarajim wa Al-Tarikh Al-Siyar Channel",
     "url": "https://radio.alukah.net/tarajim",
-    "category": "History & Biography"
+    "category": "Seenaa"
   },
   {
-    "id": 38,
-    "name": "عبدالرحمن الماجد - رواية حفص عن عاصم",
-    "url": "https://qurango.net/radio/abdulrahman_almajed",
-    "category": "Quran"
+    "id": 36,
+    "name_om": "Siiraa Nabiyyii (Alukah)",
+    "name_orig": "Alukah - Al-Sirah Al-Nabawiyyah Channel",
+    "url": "https://radio.alukah.net/sirah",
+    "category": "Siiraa"
   },
   {
-    "id": 39,
-    "name": "عبدالله خياط - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdullah_khayyat",
-    "category": "Quran"
-  },
-  {
-    "id": 40,
-    "name": "محمد الطبلاوي - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mohammad_altablaway",
-    "category": "Quran"
-  },
-  {
-    "id": 41,
-    "name": "محمود علي البنا - رواية حفص عن عاصم - المصحف المجود",
-    "url": "https://Qurango.net/radio/mahmoud_ali__albanna_mojawwad",
-    "category": "Quran"
-  },
-  {
-    "id": 42,
-    "name": "عبدالله المطرود - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdullah_almattrod",
-    "category": "Quran"
-  },
-  {
-    "id": 43,
-    "name": "الزين محمد أحمد - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/alzain_mohammad_ahmad",
-    "category": "Quran"
-  },
-  {
-    "id": 44,
-    "name": "Alukah - Kibar Al-Ulama Channel",
-    "url": "https://radio.alukah.net/ulama",
-    "category": "Scholars"
-  },
-  {
-    "id": 45,
-    "name": "Alukah - Al-Adab wa Al-Turath Al-Araby Channel",
-    "url": "https://radio.alukah.net/aladab",
-    "category": "Arabic Heritage"
-  },
-  {
-    "id": 46,
-    "name": "Alukah - Al-Maharat Channel",
-    "url": "https://radio.alukah.net/maharat",
-    "category": "Skills"
-  },
-  {
-    "id": 47,
-    "name": "Alukah - Dr Saad ibn Abdullah Al-Humayyid Channel",
-    "url": "https://radio.alukah.net/humayid",
-    "category": "Islamic Lectures"
-  },
-  {
-    "id": 48,
-    "name": "علي جابر",
-    "url": "https://Qurango.net/radio/ali_jaber",
-    "category": "Quran"
-  },
-  {
-    "id": 49,
-    "name": "ناصر القطامي",
-    "url": "https://Qurango.net/radio/nasser_alqatami",
-    "category": "Quran"
-  },
-  {
-    "id": 50,
-    "name": "محمد جبريل - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mohammed_jibreel",
-    "category": "Quran"
-  },
-  {
-    "id": 51,
-    "name": "Alukah - Dr Khalid ibn Al-Jeraisy Channel",
-    "url": "https://radio.alukah.net/aljeraisy",
-    "category": "Islamic Lectures"
-  },
-  {
-    "id": 52,
-    "name": "عبدالعزيز الأحمد - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdul_aziz_alahmad",
-    "category": "Quran"
-  },
-  {
-    "id": 53,
-    "name": "عبدالله بصفر - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdullah_basfer",
-    "category": "Quran"
-  },
-  {
-    "id": 54,
-    "name": "عبدالمحسن القاسم - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdulmohsen_alqasim",
-    "category": "Quran"
-  },
-  {
-    "id": 55,
-    "name": "إبراهيم الأخضر",
-    "url": "https://qurango.net/radio/ibrahim_alakdar",
-    "category": "Quran"
-  },
-  {
-    "id": 56,
-    "name": "محمد عثمان خان - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mohammed_osman_khan",
-    "category": "Quran"
-  },
-  {
-    "id": 57,
-    "name": "محمود خليل الحصري - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mahmoud_khalil_alhussary",
-    "category": "Quran"
-  },
-  {
-    "id": 58,
-    "name": "أحمد نعينع - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/ahmad_nauina",
-    "category": "Quran"
-  },
-  {
-    "id": 59,
-    "name": "محمد أيوب - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mohammed_ayyub",
-    "category": "Quran"
-  },
-  {
-    "id": 60,
-    "name": "Alukah - Al-Tawiyyah Al-Ijtimaiyyah Channel",
-    "url": "https://radio.alukah.net/attawiyy",
-    "category": "Social Awareness"
-  },
-  {
-    "id": 61,
-    "name": "عبدالهادي أحمد كناكري",
-    "url": "https://Qurango.net/radio/abdulhadi_kanakeri",
-    "category": "Quran"
-  },
-  {
-    "id": 62,
-    "name": "علي بن عبدالرحمن الحذيفي",
-    "url": "https://Qurango.net/radio/ali_alhuthaifi",
-    "category": "Quran"
-  },
-  {
-    "id": 63,
-    "name": "محمد اللحيدان - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mohammed_allohaidan",
-    "category": "Quran"
-  },
-  {
-    "id": 64,
-    "name": "عبدالمحسن الحارثي - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdulmohsin_alharthy",
-    "category": "Quran"
-  },
-  {
-    "id": 65,
-    "name": "علي حجاج السويسي",
-    "url": "https://Qurango.net/radio/ali_hajjaj_alsouasi",
-    "category": "Quran"
-  },
-  {
-    "id": 66,
-    "name": "خالد القحطاني - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/khaled_alqahtani",
-    "category": "Quran"
-  },
-  {
-    "id": 67,
-    "name": "شيرزاد عبدالرحمن طاهر - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/shirazad_taher",
-    "category": "Quran"
-  },
-  {
-    "id": 68,
-    "name": "عبدالمحسن العبيكان",
-    "url": "https://Qurango.net/radio/abdulmohsin_alobaikan",
-    "category": "Quran"
-  },
-  {
-    "id": 69,
-    "name": "محمد صالح عالم شاه - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mohammad_saleh_alim_shah",
-    "category": "Quran"
-  },
-  {
-    "id": 70,
-    "name": "محمود خليل الحصري - رواية حفص عن عاصم - المصحف المجود",
-    "url": "https://Qurango.net/radio/mahmoud_khalil_alhussary_mojawwad",
-    "category": "Quran"
-  },
-  {
-    "id": 71,
-    "name": "محمود خليل الحصري - رواية ورش عن نافع",
-    "url": "https://Qurango.net/radio/mahmoud_khalil_alhussary_warsh",
-    "category": "Quran"
-  },
-  {
-    "id": 72,
-    "name": "توفيق الصايغ - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/tawfeeq_assayegh",
-    "category": "Quran"
-  },
-  {
-    "id": 73,
-    "name": "عبدالودود حنيف",
-    "url": "https://Qurango.net/radio/abdulwadood_haneef",
-    "category": "Quran"
-  },
-  {
-    "id": 74,
-    "name": "جمال شاكر عبدالله - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/jamal_shaker_abdullah",
-    "category": "Quran"
-  },
-  {
-    "id": 75,
-    "name": "محمد رشاد الشريف - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mohammad_rashad_alshareef",
-    "category": "Quran"
-  },
-  {
-    "id": 76,
-    "name": "محمد عبدالكريم - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mohammad_abdullkarem",
-    "category": "Quran"
-  },
-  {
-    "id": 77,
-    "name": "نعمة الحسان",
-    "url": "https://Qurango.net/radio/neamah_alhassan",
-    "category": "Quran"
-  },
-  {
-    "id": 78,
-    "name": "محمود علي البنا - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mahmoud_ali__albanna",
-    "category": "Quran"
-  },
-  {
-    "id": 79,
-    "name": "خليفة الطنيجي - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/khalifa_altunaiji",
-    "category": "Quran"
-  },
-  {
-    "id": 80,
-    "name": "صابر عبدالحكم - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/saber_abdulhakm",
-    "category": "Quran"
-  },
-  {
-    "id": 81,
-    "name": "عبدالرشيد صوفي - رواية السوسي عن أبي عمرو",
-    "url": "https://Qurango.net/radio/abdulrasheed_soufi_assosi",
-    "category": "Quran"
-  },
-  {
-    "id": 82,
-    "name": "نبيل الرفاعي",
-    "url": "https://Qurango.net/radio/nabil_al_rifay",
-    "category": "Quran"
-  },
-  {
-    "id": 83,
-    "name": "صلاح البدير - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/salah_albudair",
-    "category": "Quran"
-  },
-  {
-    "id": 84,
-    "name": "العيون الكوشي - رواية ورش عن نافع",
-    "url": "https://Qurango.net/radio/aloyoon_alkoshi",
-    "category": "Quran"
-  },
-  {
-    "id": 85,
-    "name": "عبدالبارئ محمد - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/abdulbari_mohammad",
-    "category": "Quran"
-  },
-  {
-    "id": 86,
-    "name": "صلاح بو خاطر - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/slaah_bukhatir",
-    "category": "Quran"
-  },
-  {
-    "id": 87,
-    "name": "عمر القزابري",
-    "url": "https://Qurango.net/radio/omar_alqazabri",
-    "category": "Quran"
-  },
-  {
-    "id": 88,
-    "name": "أكرم العلاقمي - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/akram_alalaqmi",
-    "category": "Quran"
-  },
-  {
-    "id": 89,
-    "name": "عبدالرشيد صوفي - رواية خلف عن حمزة",
-    "url": "https://Qurango.net/radio/abdulrasheed_soufi_khalaf",
-    "category": "Quran"
-  },
-  {
-    "id": 90,
-    "name": "أحمد ديبان - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/ahmad_deban",
-    "category": "Quran"
-  },
-  {
-    "id": 91,
-    "name": "أحمد صابر - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/ahmad_saber",
-    "category": "Quran"
-  },
-  {
-    "id": 92,
-    "name": "أحمد عامر - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/ahmed_amer",
-    "category": "Quran"
-  },
-  {
-    "id": 93,
-    "name": "القارئ ياسين - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/alqaria_yassen",
-    "category": "Quran"
-  },
-  {
-    "id": 94,
-    "name": "زكي داغستاني - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/zaki_daghistani",
-    "category": "Quran"
-  },
-  {
-    "id": 95,
-    "name": "مصطفى إسماعيل - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/mustafa_ismail",
-    "category": "Quran"
+    "id": 1,
+    "name_om": "Halaal Raadiyoo Afaan Oromoo Adaamaa Itoophiyaa",
+    "name_orig": "Halaal Radio Afaan Oromoo Adama Ethiopia",
+    "url": "https://stream.zeno.fm/rqx24qj7offvv",
+    "category": "Afaan Oromoo"
   },
   {
     "id": 96,
-    "name": "هاني الرفاعي - رواية حفص عن عاصم",
+    "name_om": "Haani Al-Rifaa'ii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "هاني الرفاعي - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/hani_arrifai",
-    "category": "Quran"
+    "category": "Quraana"
+  },
+  {
+    "id": 33,
+    "name_om": "Hajjii (Alukah)",
+    "name_orig": "Alukah - Al-Hajj Channel",
+    "url": "https://radio.alukah.net/hajj",
+    "category": "Hajjii"
+  },
+  {
+    "id": 24,
+    "name_om": "Hadiisaa (Alukah)",
+    "name_orig": "Alukah - Al-Hadith Channel",
+    "url": "https://radio.alukah.net/hadith",
+    "category": "Hadiisa"
+  },
+  {
+    "id": 8,
+    "name_om": "Ibraahim Al-Akhdar - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "إبراهيم الأخضر - رواية حفص عن عاصم",
+    "url": "http://live.mp3quran.net:9946/",
+    "category": "Quraana"
+  },
+  {
+    "id": 55,
+    "name_om": "Ibraahim Al-Akhdar",
+    "name_orig": "إبراهيم الأخضر",
+    "url": "https://qurango.net/radio/ibrahim_alakdar",
+    "category": "Quraana"
   },
   {
     "id": 97,
-    "name": "ابراهيم الدوسري - رواية ورش عن نافع",
+    "name_om": "Ibraahim Al-Dosarii - Riwaayaa Warsh irraa Naafi'",
+    "name_orig": "ابراهيم الدوسري - رواية ورش عن نافع",
     "url": "https://Qurango.net/radio/ibrahim_aldosari",
-    "category": "Quran"
+    "category": "Quraana"
+  },
+  {
+    "id": 30,
+    "name_om": "Idriis Abkar - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "إدريس أبكر - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/idrees_abkr",
+    "category": "Quraana"
+  },
+  {
+    "id": 5,
+    "name_om": "Raadiyoo Waliigalaa - Qorattoota Adda Addaa",
+    "name_orig": "الإذاعة العامة - اذاعة متنوعة لمختلف القراء",
+    "url": "https://qurango.net/radio/mix",
+    "category": "Quraana"
+  },
+  {
+    "id": 13,
+    "name_om": "Raadiyoo Sunnaa",
+    "name_orig": "إذاعة السنة Radio Sunna",
+    "url": "http://andromeda.shoutca.st:8189/stream",
+    "category": "Sunnaa"
+  },
+  {
+    "id": 74,
+    "name_om": "Jamaal Shaakir Abdullaah - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "جمال شاكر عبدالله - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/jamal_shaker_abdullah",
+    "category": "Quraana"
   },
   {
     "id": 98,
-    "name": "خالد عبدالكافي - رواية حفص عن عاصم",
+    "name_om": "Khaalid Abdulkaafii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "خالد عبدالكافي - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/khalid_abdulkafi",
-    "category": "Quran"
+    "category": "Quraana"
+  },
+  {
+    "id": 66,
+    "name_om": "Khaalid Al-Qahtaanii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "خالد القحطاني - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/khaled_alqahtani",
+    "category": "Quraana"
+  },
+  {
+    "id": 79,
+    "name_om": "Khaliifaa Al-Xuneyjii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "خليفة الطنيجي - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/khalifa_altunaiji",
+    "category": "Quraana"
+  },
+  {
+    "id": 11,
+    "name_om": "Maahir Al-Mu'eyqlii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "ماهر المعيقلي - رواية حفص عن عاصم",
+    "url": "http://live.mp3quran.net:9932/",
+    "category": "Quraana"
+  },
+  {
+    "id": 34,
+    "name_om": "Yaadaa fi Beekumsa (Alukah)",
+    "name_orig": "Alukah - Al-Fikr wa Al-Ma'rifah Channel",
+    "url": "https://radio.alukah.net/alfikr",
+    "category": "Beekumsa"
+  },
+  {
+    "id": 12,
+    "name_om": "Raadiyoo Quraana Qulqulluu Miraath (HTTP)",
+    "name_orig": "Miraath's Holy Quraan Radio",
+    "url": "http://radio.al7eah.net/8010/stream",
+    "category": "Quraana"
+  },
+  {
+    "id": 15,
+    "name_om": "Raadiyoo Quraana Qulqulluu Miraath (HTTPS)",
+    "name_orig": "Miraaths Holy Quraan Radio",
+    "url": "https://radio.al7eah.net/8010/stream",
+    "category": "Quraana"
   },
   {
     "id": 99,
-    "name": "محمد أبو سنينة - رواية قالون عن نافع",
+    "name_om": "Muhammad Abuu Sineenaa - Riwaayaa Qaaluun irraa Naafi'",
+    "name_orig": "محمد أبو سنينة - رواية قالون عن نافع",
     "url": "https://Qurango.net/radio/sneineh",
-    "category": "Quran"
+    "category": "Quraana"
   },
   {
-    "id": 100,
-    "name": "سيد رمضان - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/sayeed_ramadan",
-    "category": "Quran"
+    "id": 59,
+    "name_om": "Muhammad Ayyuub - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمد أيوب - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mohammed_ayyub",
+    "category": "Quraana"
   },
   {
-    "id": 101,
-    "name": "عادل ريان - رواية حفص عن عاصم",
-    "url": "https://Qurango.net/radio/adel_ryyan",
-    "category": "Quran"
+    "id": 76,
+    "name_om": "Muhammad Abdulkariim - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمد عبدالكريم - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mohammad_abdullkarem",
+    "category": "Quraana"
+  },
+  {
+    "id": 50,
+    "name_om": "Muhammad Jibriil - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمد جبريل - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mohammed_jibreel",
+    "category": "Quraana"
+  },
+  {
+    "id": 63,
+    "name_om": "Muhammad Al-Luheydaan - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمد اللحيدان - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mohammed_allohaidan",
+    "category": "Quraana"
+  },
+  {
+    "id": 56,
+    "name_om": "Muhammad Usmaan Khaan - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمد عثمان خان - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mohammed_osman_khan",
+    "category": "Quraana"
+  },
+  {
+    "id": 75,
+    "name_om": "Muhammad Rashaad Al-Shariif - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمد رشاد الشريف - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mohammad_rashad_alshareef",
+    "category": "Quraana"
+  },
+  {
+    "id": 69,
+    "name_om": "Muhammad Saalih Aalim Shaah - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمد صالح عالم شاه - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mohammad_saleh_alim_shah",
+    "category": "Quraana"
+  },
+  {
+    "id": 21,
+    "name_om": "Muhammad Siddiiq Al-Minshaawii - Riwaayaa Hafs - Mushaf Mujawwad",
+    "name_orig": "محمد صديق المنشاوي - رواية حفص عن عاصم - المصحف المجود",
+    "url": "https://qurango.net/radio/mohammed_siddiq_alminshawi_mojawwad",
+    "category": "Quraana"
+  },
+  {
+    "id": 40,
+    "name_om": "Muhammad Xablaawii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمد الطبلاوي - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mohammad_altablaway",
+    "category": "Quraana"
+  },
+  {
+    "id": 78,
+    "name_om": "Mahmuud Alii Al-Bannaa - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمود علي البنا - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mahmoud_ali__albanna",
+    "category": "Quraana"
+  },
+  {
+    "id": 41,
+    "name_om": "Mahmuud Alii Al-Bannaa - Riwaayaa Hafs - Mushaf Mujawwad",
+    "name_orig": "محمود علي البنا - رواية حفص عن عاصم - المصحف المجود",
+    "url": "https://Qurango.net/radio/mahmoud_ali__albanna_mojawwad",
+    "category": "Quraana"
   },
   {
     "id": 102,
-    "name": "محمود الشيمي - رواية الدوري عن الكسائي",
+    "name_om": "Mahmuud Al-Sheeymii - Riwaayaa Al-Duurii irraa Al-Kisaa'ii",
+    "name_orig": "محمود الشيمي - رواية الدوري عن الكسائي",
     "url": "https://Qurango.net/radio/mahmood_alsheimy",
-    "category": "Quran"
+    "category": "Quraana"
+  },
+  {
+    "id": 57,
+    "name_om": "Mahmuud Khaliil Al-Husarii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "محمود خليل الحصري - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mahmoud_khalil_alhussary",
+    "category": "Quraana"
+  },
+  {
+    "id": 70,
+    "name_om": "Mahmuud Khaliil Al-Husarii - Riwaayaa Hafs - Mushaf Mujawwad",
+    "name_orig": "محمود خليل الحصري - رواية حفص عن عاصم - المصحف المجود",
+    "url": "https://Qurango.net/radio/mahmoud_khalil_alhussary_mojawwad",
+    "category": "Quraana"
+  },
+  {
+    "id": 71,
+    "name_om": "Mahmuud Khaliil Al-Husarii - Riwaayaa Warsh irraa Naafi'",
+    "name_orig": "محمود خليل الحصري - رواية ورش عن نافع",
+    "url": "https://Qurango.net/radio/mahmoud_khalil_alhussary_warsh",
+    "category": "Quraana"
+  },
+  {
+    "id": 95,
+    "name_om": "Mustafaa Ismaa'iil - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "مصطفى إسماعيل - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/mustafa_ismail",
+    "category": "Quraana"
+  },
+  {
+    "id": 82,
+    "name_om": "Nabiil Al-Rifaa'ii",
+    "name_orig": "نبيل الرفاعي",
+    "url": "https://Qurango.net/radio/nabil_al_rifay",
+    "category": "Quraana"
+  },
+  {
+    "id": 49,
+    "name_om": "Naasir Al-Qaxaamii",
+    "name_orig": "ناصر القطامي",
+    "url": "https://Qurango.net/radio/nasser_alqatami",
+    "category": "Quraana"
+  },
+  {
+    "id": 77,
+    "name_om": "Ni'maa Al-Hassaan",
+    "name_orig": "نعمة الحسان",
+    "url": "https://Qurango.net/radio/neamah_alhassan",
+    "category": "Quraana"
+  },
+  {
+    "id": 26,
+    "name_om": "Dubartii Musliimaa (Alukah)",
+    "name_orig": "Alukah - Al-Mar'ah Al-Muslimah Channel",
+    "url": "https://radio.alukah.net/almarah",
+    "category": "Darsii Islaamaa"
+  },
+  {
+    "id": 87,
+    "name_om": "Umar Al-Qazaabrii",
+    "name_orig": "عمر القزابري",
+    "url": "https://Qurango.net/radio/omar_alqazabri",
+    "category": "Quraana"
+  },
+  {
+    "id": 19,
+    "name_om": "Chaanaalii Quraana Al-Kariim (Alukah)",
+    "name_orig": "Alukah - Al-Quran Al-Karim Channel",
+    "url": "https://radio.alukah.net/quran",
+    "category": "Quraana"
+  },
+  {
+    "id": 2,
+    "name_om": "Raadiyoo Tafsiira Quraanaa",
+    "name_orig": "Quran Radio Tafsir",
+    "url": "http://206.72.199.179:9992/stream?type=http&nocache=226921",
+    "category": "Tafsiira"
+  },
+  {
+    "id": 14,
+    "name_om": "Buufata Quraana Sa'udii",
+    "name_orig": "Saudi Quran Station",
+    "url": "http://stream.radiojar.com/0tpy1h0kxtzuv",
+    "category": "Quraana"
+  },
+  {
+    "id": 6,
+    "name_om": "Qaarii Sheek Abuu Bakr Al-Shaatirii",
+    "name_orig": "القارئ شيخ ابو بكر الشاطري",
+    "url": "http://live.mp3quran.net:9966",
+    "category": "Quraana"
+  },
+  {
+    "id": 93,
+    "name_om": "Qaarii Yaasiin - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "القارئ ياسين - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/alqaria_yassen",
+    "category": "Quraana"
+  },
+  {
+    "id": 4,
+    "name_om": "Ruqyaa Shari'aa",
+    "name_orig": "الرقية الشرعية",
+    "url": "http://live.mp3quran.net:9936/",
+    "category": "Ruqyaa"
+  },
+  {
+    "id": 80,
+    "name_om": "Saabir Abdulhakam - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "صابر عبدالحكم - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/saber_abdulhakm",
+    "category": "Quraana"
+  },
+  {
+    "id": 20,
+    "name_om": "Sa'd Al-Ghaamidii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "سعد الغامدي - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/saad_alghamdi",
+    "category": "Quraana"
+  },
+  {
+    "id": 23,
+    "name_om": "Su'uud Al-Shureym - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "سعود الشريم - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/saud_alshuraim",
+    "category": "Quraana"
+  },
+  {
+    "id": 100,
+    "name_om": "Sayyid Ramadaan - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "سيد رمضان - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/sayeed_ramadan",
+    "category": "Quraana"
+  },
+  {
+    "id": 67,
+    "name_om": "Shiirzaad Abdurrahmaan Xaahir - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "شيرزاد عبدالرحمن طاهر - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/shirazad_taher",
+    "category": "Quraana"
+  },
+  {
+    "id": 83,
+    "name_om": "Salaah Al-Budeyr - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "صلاح البدير - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/salah_albudair",
+    "category": "Quraana"
+  },
+  {
+    "id": 86,
+    "name_om": "Salaah Buu Khaaxir - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "صلاح بو خاطر - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/slaah_bukhatir",
+    "category": "Quraana"
+  },
+  {
+    "id": 3,
+    "name_om": "Tilaawwaa Gabaabduu Filatamtuu",
+    "name_orig": "تراتيل قصيرة متميزة",
+    "url": "http://live.mp3quran.net:9702/",
+    "category": "Quraana"
+  },
+  {
+    "id": 72,
+    "name_om": "Towfiiq Al-Saayigh - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "توفيق الصايغ - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/tawfeeq_assayegh",
+    "category": "Quraana"
+  },
+  {
+    "id": 60,
+    "name_om": "Hubannoo Hawaasaa (Alukah)",
+    "name_orig": "Alukah - Al-Tawiyyah Al-Ijtimaiyyah Channel",
+    "url": "https://radio.alukah.net/attawiyy",
+    "category": "Hubannoo Hawaasaa"
+  },
+  {
+    "id": 16,
+    "name_om": "Raadiyoo UFM",
+    "name_orig": "UFM Radio",
+    "url": "http://stream.ufmradio.com:8000/",
+    "category": "Raadiyoo"
+  },
+  {
+    "id": 52,
+    "name_om": "Abdul'aziiz Al-Ahmada - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالعزيز الأحمد - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdul_aziz_alahmad",
+    "category": "Quraana"
+  },
+  {
+    "id": 85,
+    "name_om": "Abdulbaarii Muhammad - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالبارئ محمد - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdulbari_mohammad",
+    "category": "Quraana"
+  },
+  {
+    "id": 29,
+    "name_om": "Abdulbaasix Abdusamad - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالباسط عبدالصمد - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdulbasit_abdulsamad",
+    "category": "Quraana"
+  },
+  {
+    "id": 18,
+    "name_om": "Abdulbaasix Abdusamad - Riwaayaa Hafs - Mushaf Mujawwad",
+    "name_orig": "عبدالباسط عبدالصمد - رواية حفص عن عاصم - المصحف المجود",
+    "url": "https://qurango.net/radio/abdulbasit_abdulsamad_mojawwad",
+    "category": "Quraana"
+  },
+  {
+    "id": 31,
+    "name_om": "Abdulbaasix Abdusamad - Riwaayaa Warsh irraa Naafi'",
+    "name_orig": "عبدالباسط عبدالصمد - رواية ورش عن نافع",
+    "url": "https://Qurango.net/radio/abdulbasit_abdulsamad_warsh",
+    "category": "Quraana"
+  },
+  {
+    "id": 61,
+    "name_om": "Abdulhaadii Ahmada Kanaakrii",
+    "name_orig": "عبدالهادي أحمد كناكري",
+    "url": "https://Qurango.net/radio/abdulhadi_kanakeri",
+    "category": "Quraana"
+  },
+  {
+    "id": 53,
+    "name_om": "Abdullaah Basfar - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالله بصفر - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdullah_basfer",
+    "category": "Quraana"
+  },
+  {
+    "id": 39,
+    "name_om": "Abdullaah Khayyaax - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالله خياط - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdullah_khayyat",
+    "category": "Quraana"
+  },
+  {
+    "id": 42,
+    "name_om": "Abdullaah Al-Maxruud - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالله المطرود - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdullah_almattrod",
+    "category": "Quraana"
+  },
+  {
+    "id": 64,
+    "name_om": "Abdulmuhsin Al-Haarthii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالمحسن الحارثي - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdulmohsin_alharthy",
+    "category": "Quraana"
+  },
+  {
+    "id": 68,
+    "name_om": "Abdulmuhsin Al-Ubeykaan",
+    "name_orig": "عبدالمحسن العبيكان",
+    "url": "https://Qurango.net/radio/abdulmohsin_alobaikan",
+    "category": "Quraana"
+  },
+  {
+    "id": 54,
+    "name_om": "Abdulmuhsin Al-Qaasim - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالمحسن القاسم - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdulmohsen_alqasim",
+    "category": "Quraana"
+  },
+  {
+    "id": 38,
+    "name_om": "Abdurrahmaan Al-Maajid - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالرحمن الماجد - رواية حفص عن عاصم",
+    "url": "https://qurango.net/radio/abdulrahman_almajed",
+    "category": "Quraana"
+  },
+  {
+    "id": 32,
+    "name_om": "Abdurrahmaan Al-Sudeysi - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "عبدالرحمن السديس - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/abdulrahman_alsudaes",
+    "category": "Quraana"
+  },
+  {
+    "id": 81,
+    "name_om": "Abdulrashiid Suufii - Riwaayaa Al-Suusii irraa Abuu Amr",
+    "name_orig": "عبدالرشيد صوفي - رواية السوسي عن أبي عمرو",
+    "url": "https://Qurango.net/radio/abdulrasheed_soufi_assosi",
+    "category": "Quraana"
+  },
+  {
+    "id": 89,
+    "name_om": "Abdulrashiid Suufii - Riwaayaa Khalaf irraa Hamzaa",
+    "name_orig": "عبدالرشيد صوفي - رواية خلف عن حمزة",
+    "url": "https://Qurango.net/radio/abdulrasheed_soufi_khalaf",
+    "category": "Quraana"
+  },
+  {
+    "id": 73,
+    "name_om": "Abdulwaduud Haniif",
+    "name_orig": "عبدالودود حنيف",
+    "url": "https://Qurango.net/radio/abdulwadood_haneef",
+    "category": "Quraana"
+  },
+  {
+    "id": 84,
+    "name_om": "Al-Uyuun Al-Kuushii - Riwaayaa Warsh irraa Naafi'",
+    "name_orig": "العيون الكوشي - رواية ورش عن نافع",
+    "url": "https://Qurango.net/radio/aloyoon_alkoshi",
+    "category": "Quraana"
+  },
+  {
+    "id": 17,
+    "name_om": "Yaasir Al-Dosarii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "ياسر الدوسري - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/yasser_aldosari",
+    "category": "Quraana"
+  },
+  {
+    "id": 94,
+    "name_om": "Zakii Daaghistaanii - Riwaayaa Hafs irraa Aasim",
+    "name_orig": "زكي داغستاني - رواية حفص عن عاصم",
+    "url": "https://Qurango.net/radio/zaki_daghistani",
+    "category": "Quraana"
   }
 ]
