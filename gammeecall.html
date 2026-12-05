@@ -108,8 +108,8 @@
   </div>
 
   <div class="row">
-    <button class="btn-gold" onclick="toggleMic()">Mic</button>
-    <button class="btn-gold" onclick="toggleCam()">Cam</button>
+    <button class="btn-gold" id="mic-btn" onclick="toggleMic()">Mic Banaa</button>
+    <button class="btn-gold" id="cam-btn" onclick="toggleCam()">Cam Banaa</button>
   </div>
 </div>
 
@@ -121,6 +121,22 @@ let videoTrack = null;
 let joined = false;
 let micOn = true;
 let camOn = true;
+
+const params = new URLSearchParams(window.location.search);
+const presetChannel = params.get("channel");
+const presetCam = params.get("cam");
+if (presetChannel) {
+  document.getElementById("channel-input").value = presetChannel;
+}
+if (presetCam === "false") {
+  camOn = false;
+}
+
+function updateButtons() {
+  document.getElementById("mic-btn").innerText = micOn ? "Mic Banaa" : "Mic Cufaa";
+  document.getElementById("cam-btn").innerText = camOn ? "Cam Banaa" : "Cam Cufaa";
+}
+updateButtons();
 
 function setStatus(msg) {
   document.getElementById("status").innerText = msg;
@@ -157,9 +173,16 @@ async function joinCall() {
 
     await client.join(APP_ID, ch, null, null);
     audioTrack = await AgoraRTC.createMicrophoneAudioTrack();
-    videoTrack = await AgoraRTC.createCameraVideoTrack();
-    videoTrack.play("local-player");
-    await client.publish([audioTrack, videoTrack]);
+    await audioTrack.setEnabled(micOn);
+
+    const tracksToPublish = [audioTrack];
+    if (camOn) {
+      videoTrack = await AgoraRTC.createCameraVideoTrack();
+      videoTrack.play("local-player");
+      tracksToPublish.push(videoTrack);
+    }
+
+    await client.publish(tracksToPublish);
     joined = true;
     setStatus("Seeneera — Channel: " + ch);
   } catch (e) {
@@ -181,13 +204,23 @@ async function toggleMic() {
   if (!audioTrack) return;
   micOn = !micOn;
   await audioTrack.setEnabled(micOn);
+  updateButtons();
   setStatus(micOn ? "Mic banaa" : "Mic cufaa");
 }
 
 async function toggleCam() {
-  if (!videoTrack) return;
   camOn = !camOn;
-  await videoTrack.setEnabled(camOn);
+  if (!videoTrack && camOn) {
+    videoTrack = await AgoraRTC.createCameraVideoTrack();
+    videoTrack.play("local-player");
+    if (client && joined) {
+      await client.publish(videoTrack);
+    }
+  }
+  if (videoTrack) {
+    await videoTrack.setEnabled(camOn);
+  }
+  updateButtons();
   setStatus(camOn ? "Cam banaa" : "Cam cufaa");
 }
 </script>
