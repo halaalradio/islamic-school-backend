@@ -1,196 +1,193 @@
 [
   {
     "id": 1,
-    "name": "Halaal Radio islam",
+    "name": "Halaal Radio islam | راديو حلال الإسلامي",
     "url": "https://stream.zeno.fm/rqx24qj7offvv",
     "category": "Afaan Oromoo"
   },
   {
     "id": 2,
-    "name": "Quran Radio Tafsir",
+    "name": "Quran Radio Tafsir | إذاعة القرآن والتفسير",
     "url": "http://206.72.199.179:9992/stream?type=http&nocache=226921",
     "category": "Tafsir"
   },
-  
-  
- 
   {
     "id": 6,
-    "name": "أذكار الصباح",
+    "name": "Azkaara Ganamaa | أذكار الصباح",
     "url": "https://qurango.net/radio/athkar_sabah",
     "category": "Athkar"
   },
   {
     "id": 7,
-    "name": "أذكار المساء",
+    "name": "Azkaara Galgalaa | أذكار المساء",
     "url": "https://qurango.net/radio/athkar_masa",
     "category": "Athkar"
   },
   {
     "id": 8,
-    "name": "إذاعة أحمد الطرابلسي",
+    "name": "Raadiyoo Ahmad Al-Taraabulsi | إذاعة أحمد الطرابلسي",
     "url": "https://Qurango.net/radio/ahmed_altrabulsi",
     "category": "Quran"
   },
   {
     "id": 9,
-    "name": "إذاعة أحمد العجمي",
+    "name": "Raadiyoo Ahmad Al-Ajmi | إذاعة أحمد العجمي",
     "url": "https://Qurango.net/radio/ahmad_alajmy",
     "category": "Quran"
   },
   {
     "id": 10,
-    "name": "إذاعة أحمد خضر الطرابلسي",
+    "name": "Raadiyoo Ahmad Khadar Al-Taraabulsi | إذاعة أحمد خضر الطرابلسي",
     "url": "https://Qurango.net/radio/ahmad_khader_altarabulsi",
     "category": "Quran"
   },
   {
     "id": 11,
-    "name": "إذاعة ابراهيم الدوسري",
+    "name": "Raadiyoo Ibraahim Al-Doosarii | إذاعة ابراهيم الدوسري",
     "url": "https://Qurango.net/radio/ibrahim_aldosari",
     "category": "Quran"
   },
   {
     "id": 12,
-    "name": "إذاعة القران الكريم دولة البحرين",
+    "name": "Raadiyoo Qur'aana Kariim - Baahreen | إذاعة القران الكريم دولة البحرين",
     "url": "https://prod-34-82-94-205.wostreaming.net/ihorizonsradio-sakfmmp3-ibc1?session-id=3453c3202479222be48941d99f762a88",
     "category": "Quran"
   },
   {
     "id": 13,
-    "name": "إذاعة القران الكريم دولة السعودية",
+    "name": "Raadiyoo Qur'aana Kariim - Sa'uudii | إذاعة القران الكريم دولة السعودية",
     "url": "http://n0e.radiojar.com/4wqre23fytzuv?rj-ttl=5&rj-tok=AAABgDTrkhEAsmBCfbT280gMag",
     "category": "Quran"
   },
   {
     "id": 14,
-    "name": "إذاعة القران الكريم دولة مصر",
+    "name": "Raadiyoo Qur'aana Kariim - Masrii | إذاعة القران الكريم دولة مصر",
     "url": "http://n02.radiojar.com/v33ay8543d0uv?rj-ttl=5&rj-tok=AAABgDTqH90AIyBNaL5t4qE1IA",
     "category": "Quran"
   },
   {
     "id": 16,
-    "name": "إذاعة تفسير ابن عثيمين (Tuner)",
+    "name": "Raadiyoo Tafsiira Ibn Useymiin | إذاعة تفسير ابن عثيمين (Tuner)",
     "url": "https://qurango.net/radio/tafseer",
     "category": "Tafsir"
   },
   {
     "id": 17,
-    "name": "إذاعة عبدالباسط عبدالصمد",
+    "name": "Raadiyoo Abdulbaasix Abdulsamad | إذاعة عبدالباسط عبدالصمد",
     "url": "https://Qurango.net/radio/abdulbasit_abdulsamad_warsh",
     "category": "Quran"
   },
   {
     "id": 18,
-    "name": "إذاعة علي الحذيفي (قالون)",
+    "name": "Raadiyoo Alii Al-Huzeifii (Qaaloon) | إذاعة علي الحذيفي (قالون)",
     "url": "https://Qurango.net/radio/ali_alhuthaifi_qalon",
     "category": "Quran"
   },
   {
     "id": 19,
-    "name": "إذاعة ماهر المعيقلي",
+    "name": "Raadiyoo Maahir Al-Mu'ayqalii | إذاعة ماهر المعيقلي",
     "url": "https://Qurango.net/radio/maher_al_meaqli",
     "category": "Quran"
   },
   {
     "id": 20,
-    "name": "إذاعة محمد عبدالكريم",
+    "name": "Raadiyoo Muhammad Abdulkariim | إذاعة محمد عبدالكريم",
     "url": "https://Qurango.net/radio/mohammad_abdullkarem",
     "category": "Quran"
   },
   {
     "id": 21,
-    "name": "إذاعة محمود خليل الحصري",
+    "name": "Raadiyoo Mahmuud Khaliil Al-Husarii | إذاعة محمود خليل الحصري",
     "url": "https://Qurango.net/radio/mahmoud_khalil_alhussary",
     "category": "Quran"
   },
   {
     "id": 22,
-    "name": "إذاعة محمود علي البنا",
+    "name": "Raadiyoo Mahmuud Alii Al-Bannaa | إذاعة محمود علي البنا",
     "url": "https://Qurango.net/radio/mahmoud_ali__albanna",
     "category": "Quran"
   },
   {
     "id": 23,
-    "name": "الزين محمد أحمد - رواية حفص عن عاصم",
+    "name": "Al-Zeyn Muhammad Ahmad (Hafs an Aasim) | الزين محمد أحمد - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/alzain_mohammad_ahmad",
     "category": "Quran"
   },
   {
     "id": 24,
-    "name": "السيرة النبوية - 400 حلقة عن سيرة نبينا محمد",
+    "name": "Siiraa Nabiyyii - Kutaa 400 | السيرة النبوية - 400 حلقة عن سيرة نبينا محمد",
     "url": "https://Qurango.net/radio/fi_zilal_alsiyra",
     "category": "Seerah"
   },
   {
     "id": 25,
-    "name": "العيون الكوشي - رواية ورش عن نافع",
+    "name": "Al-Uyuun Al-Kuushii (Warsh an Naafi') | العيون الكوشي - رواية ورش عن نافع",
     "url": "https://Qurango.net/radio/aloyoon_alkoshi",
     "category": "Quran"
   },
   {
     "id": 26,
-    "name": "القارئ ياسين - رواية حفص عن عاصم",
+    "name": "Qaarii Yaasiin (Hafs an Aasim) | القارئ ياسين - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/alqaria_yassen",
     "category": "Quran"
   },
   {
     "id": 27,
-    "name": "سعود الشريم - رواية حفص عن عاصم",
+    "name": "Su'uud Al-Shureym (Hafs an Aasim) | سعود الشريم - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/saud_alshuraim",
     "category": "Quran"
   },
   {
     "id": 28,
-    "name": "صلاح البدير - رواية حفص عن عاصم",
+    "name": "Salaah Al-Budeyr (Hafs an Aasim) | صلاح البدير - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/salah_albudair",
     "category": "Quran"
   },
   {
     "id": 29,
-    "name": "صلاح بو خاطر - رواية حفص عن عاصم",
+    "name": "Salaah Buu Khaaxir (Hafs an Aasim) | صلاح بو خاطر - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/slaah_bukhatir",
     "category": "Quran"
   },
   {
     "id": 30,
-    "name": "عبدالرحمن السديس - رواية حفص عن عاصم",
+    "name": "Abdurrahmaan Al-Sudeysi (Hafs an Aasim) | عبدالرحمن السديس - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/abdulrahman_alsudaes",
     "category": "Quran"
   },
   {
     "id": 31,
-    "name": "عبدالله المطرود - رواية حفص عن عاصم",
+    "name": "Abdullaah Al-Maxruud (Hafs an Aasim) | عبدالله المطرود - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/abdullah_almattrod",
     "category": "Quran"
   },
   {
     "id": 32,
-    "name": "عبدالله بصفر - رواية حفص عن عاصم",
+    "name": "Abdullaah Basfar (Hafs an Aasim) | عبدالله بصفر - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/abdullah_basfer",
     "category": "Quran"
   },
   {
     "id": 33,
-    "name": "عبدالودود حنيف",
+    "name": "Abdulwaduud Haniif | عبدالودود حنيف",
     "url": "https://Qurango.net/radio/abdulwadood_haneef",
     "category": "Quran"
   },
   {
     "id": 34,
-    "name": "علي بن عبدالرحمن الحذيفي",
+    "name": "Alii bin Abdurrahmaan Al-Huzeifii | علي بن عبدالرحمن الحذيفي",
     "url": "https://Qurango.net/radio/ali_alhuthaifi",
     "category": "Quran"
   },
   {
     "id": 35,
-    "name": "علي جابر",
+    "name": "Alii Jaabir | علي جابر",
     "url": "https://Qurango.net/radio/ali_jaber",
     "category": "Quran"
   },
   {
     "id": 36,
-    "name": "ياسر الدوسري - رواية حفص عن عاصم",
+    "name": "Yaasir Al-Doosarii (Hafs an Aasim) | ياسر الدوسري - رواية حفص عن عاصم",
     "url": "https://Qurango.net/radio/yasser_aldosari",
     "category": "Quran"
   }
