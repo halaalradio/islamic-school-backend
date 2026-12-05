@@ -11,24 +11,9 @@
     "url": "http://206.72.199.179:9992/stream?type=http&nocache=226921",
     "category": "Tafsir"
   },
-  {
-    "id": 3,
-    "name": "Radio Al Ansaar",
-    "url": "https://www.radio-south-africa.co.za/radio-al-ansaar",
-    "category": "Islamic"
-  },
-  {
-    "id": 4,
-    "name": "Radio Islam International (LiveOnlineRadio)",
-    "url": "https://liveonlineradio.net/radio-islam-international",
-    "category": "Islamic"
-  },
-  {
-    "id": 5,
-    "name": "Radio Islam International (MyTuner)",
-    "url": "https://mytuner-radio.com/radio/channel-islam-international-445632/",
-    "category": "Islamic"
-  },
+  
+  
+ 
   {
     "id": 6,
     "name": "أذكار الصباح",
