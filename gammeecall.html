@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gamme Call — Web Guest</title>
+<script src="https://download.agora.io/sdk/release/AgoraRTC_N-4.22.0.js"></script>
+<style>
+  body {
+    margin: 0;
+    padding: 16px;
+    background: #07160e;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+  }
+  .box {
+    max-width: 720px;
+    margin: 0 auto;
+    background: #10271a;
+    border: 1px solid #294c37;
+    border-top: 3px solid #d4af37;
+    border-radius: 14px;
+    padding: 16px;
+  }
+  h2 {
+    margin: 0 0 12px 0;
+    color: #d4af37;
+    font-size: 20px;
+  }
+  .row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #39694f;
+    background: #0b1b12;
+    color: #ffffff;
+    font-size: 14px;
+  }
+  button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  .btn-green { background: #16834a; }
+  .btn-red { background: #dc3545; }
+  .btn-gold { background: #b38b21; }
+  .stage {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    background: #030805;
+    border: 1px solid #365943;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 12px;
+  }
+  #remote-player {
+    width: 100%;
+    height: 100%;
+  }
+  #local-player {
+    position: absolute;
+    width: 110px;
+    height: 150px;
+    top: 12px;
+    right: 12px;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #1c2c22;
+    z-index: 5;
+  }
+  #remote-player video, #local-player video {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+  .status {
+    font-size: 13px;
+    color: #f5dc8a;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+<div class="box">
+  <h2>GAMME CALL — Web</h2>
+  <div class="status" id="status">Qophaa'aa jira...</div>
+
+  <div class="row">
+    <input type="text" id="channel-input" placeholder="Channel ykn ID nama bilbiltuuf (fkn: gamme-6353)" />
+    <button class="btn-green" onclick="joinCall()">Seeni</button>
+    <button class="btn-red" onclick="leaveCall()">Ba'i</button>
+  </div>
+
+  <div class="stage">
+    <div id="remote-player"></div>
+    <div id="local-player"></div>
+  </div>
+
+  <div class="row">
+    <button class="btn-gold" onclick="toggleMic()">Mic</button>
+    <button class="btn-gold" onclick="toggleCam()">Cam</button>
+  </div>
+</div>
+
+<script>
+const APP_ID = "ba99683a8ae6406caf1cd3e9ee8b02fc";
+let client = null;
+let audioTrack = null;
+let videoTrack = null;
+let joined = false;
+let micOn = true;
+let camOn = true;
+
+function setStatus(msg) {
+  document.getElementById("status").innerText = msg;
+}
+
+function normalizeChannel(raw) {
+  return (raw || "").trim().toLowerCase().replace(/[^a-z0-9_-]/g, "") || "gamme_call_room";
+}
+
+async function joinCall() {
+  if (joined) {
+    setStatus("Duraan seenitee jirta.");
+    return;
+  }
+  const ch = normalizeChannel(document.getElementById("channel-input").value);
+  try {
+    setStatus("Seenaa jira: " + ch);
+    if (!client) {
+      client = AgoraRTC.createClient({ mode: "rtc", codec: "vp8" });
+      client.on("user-published", async (user, mediaType) => {
+        await client.subscribe(user, mediaType);
+        if (mediaType === "video") {
+          user.videoTrack.play("remote-player");
+          setStatus("Wal-qabateera (" + ch + ")");
+        }
+        if (mediaType === "audio") {
+          user.audioTrack.play();
+        }
+      });
+      client.on("user-left", () => {
+        setStatus("Keessummaan ba'eera.");
+      });
+    }
+
+    await client.join(APP_ID, ch, null, null);
+    audioTrack = await AgoraRTC.createMicrophoneAudioTrack();
+    videoTrack = await AgoraRTC.createCameraVideoTrack();
+    videoTrack.play("local-player");
+    await client.publish([audioTrack, videoTrack]);
+    joined = true;
+    setStatus("Seeneera — Channel: " + ch);
+  } catch (e) {
+    setStatus("Dogoggora: " + (e.message || e));
+  }
+}
+
+async function leaveCall() {
+  try {
+    if (audioTrack) { audioTrack.stop(); audioTrack.close(); audioTrack = null; }
+    if (videoTrack) { videoTrack.stop(); videoTrack.close(); videoTrack = null; }
+    if (client && joined) { await client.leave(); }
+  } catch (e) {}
+  joined = false;
+  setStatus("Ba'eera.");
+}
+
+async function toggleMic() {
+  if (!audioTrack) return;
+  micOn = !micOn;
+  await audioTrack.setEnabled(micOn);
+  setStatus(micOn ? "Mic banaa" : "Mic cufaa");
+}
+
+async function toggleCam() {
+  if (!videoTrack) return;
+  camOn = !camOn;
+  await videoTrack.setEnabled(camOn);
+  setStatus(camOn ? "Cam banaa" : "Cam cufaa");
+}
+</script>
+</body>
+</html>
