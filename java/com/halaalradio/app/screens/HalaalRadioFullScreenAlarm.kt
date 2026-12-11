@@ -10,7 +10,7 @@ import android.net.Uri
 import android.os.Build
 import android.provider.Settings
 import androidx.core.app.NotificationCompat
-import com.halaalradio.app.R
+import com.halaalradio.R
 
 object HalaalRadioFullScreenAlarm {
 
