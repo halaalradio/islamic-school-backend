@@ -16,7 +16,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material.MaterialTheme
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -41,7 +41,7 @@ fun <T> AnimatedMenu(
     parentSize: Int = itemSize + 20,
     menuEnterAnim: EnterTransition = scaleIn(tween(openDuration)),
     menuExitAnim: ExitTransition = scaleOut(tween(openDuration)),
-    backgroundColor: Color = MaterialTheme.colors.onBackground.copy(alpha = 0.8f),
+    backgroundColor: Color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.8f),
     direction: MenuDirection = MenuDirection.Horizontal,
     itemBuilder: @Composable (Int, T, Modifier) -> Unit
 ) {
