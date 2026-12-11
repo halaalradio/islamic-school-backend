@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "header_title": "Halaal Radio FM",
   "header_subtitle": "Sagalee Dhugaa — Adama",
   "radio_title": "Halaal Radio FM - Live",
@@ -11,6 +11,13 @@
     "title": "Oduu Ariifachiisaa",
     "description": "Sagantaa addaa har'aa Halaal Radio FM irratti hordofaa.",
     "image_url": ""
+  },
+  "menu": {
+    "drawer_title": "Halaal Radio FM",
+    "drawer_subtitle": "Adaamaa, Ethiopia",
+    "swipe_enabled": true,
+    "hidden_items": [],
+    "custom_labels": {}
   },
   "footer_title": "Halaal Radio FM",
   "footer_subtitle": "Osoo hin dhaabatin tamsaasa irra jira"
