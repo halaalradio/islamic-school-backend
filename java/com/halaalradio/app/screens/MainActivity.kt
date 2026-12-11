@@ -25,7 +25,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import com.bumptech.glide.Glide
-import com.halaalradio.app.R
+import com.halaalradio.R
 import com.halaalradio.app.all_radio.AllRadioStationsActivity
 import com.halaalradio.app.kalaalndara_islaamaa.KalaandaraIslaamaaActivity
 import com.halaalradio.app.marriage.MarriageActivity
