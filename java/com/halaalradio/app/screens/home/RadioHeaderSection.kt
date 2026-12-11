@@ -24,7 +24,7 @@ import android.widget.ImageButton
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
-import com.halaalradio.app.R
+import com.halaalradio.R
 
 object RadioHeaderSection {
 
