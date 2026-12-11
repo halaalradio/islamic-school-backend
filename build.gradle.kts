@@ -37,5 +37,6 @@ android {
 }
 
 dependencies {
-    // Yoo dependency keessan koodii biraa keessa jiraate asitti dabalaa
+    implementation("com.google.android.material:material:1.12.0")
+    // Yoo dependency keessan biroo qabaattan asitti dabalaa
 }
