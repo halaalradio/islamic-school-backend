@@ -27,7 +27,7 @@ import android.util.Log
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import androidx.core.content.ContextCompat
-import com.halaalradio.app.R
+import com.halaalradio.R
 import com.halaalradio.app.prayer.DailyRescheduler
 import java.util.Locale
 import java.util.TimeZone
