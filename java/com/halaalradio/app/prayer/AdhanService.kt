@@ -16,7 +16,7 @@ import android.os.Build
 import android.os.IBinder
 import android.os.PowerManager
 import androidx.core.app.NotificationCompat
-import com.halaalradio.app.R
+import com.halaalradio.R
 import com.halaalradio.app.screens.MainActivity
 
 class AdhanService : Service() {
