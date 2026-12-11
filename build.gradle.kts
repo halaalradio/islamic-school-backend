@@ -38,6 +38,8 @@ android {
 
 dependencies {
     implementation("com.google.android.material:material:1.12.0")
+    implementation("androidx.browser:browser:1.8.0")
+    implementation("com.github.bumptech.glide:glide:4.16.0")
 
     val composeBom = platform("androidx.compose:compose-bom:2024.10.00")
     implementation(composeBom)
