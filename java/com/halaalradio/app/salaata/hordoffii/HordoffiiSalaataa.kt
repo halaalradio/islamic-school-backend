@@ -1,4 +1,3 @@
-
 package com.halaalradio.app.salaata.hordoffii
 
 import android.app.NotificationChannel
@@ -22,7 +21,7 @@ import android.widget.Toast
 import android.view.View
 import androidx.appcompat.app.AlertDialog
 import androidx.core.app.NotificationCompat
-import com.halaalradio.app.R
+import com.halaalradio.R
 import com.halaalradio.app.screens.MainActivity
 import java.text.SimpleDateFormat
 import java.util.Date
