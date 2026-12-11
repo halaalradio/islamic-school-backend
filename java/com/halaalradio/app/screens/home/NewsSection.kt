@@ -21,7 +21,7 @@ import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
-import com.halaalradio.app.R
+import com.halaalradio.R
 import com.halaalradio.app.media.BloggerNewsHelper
 import com.halaalradio.app.media.BreakingNewsHelper
 
