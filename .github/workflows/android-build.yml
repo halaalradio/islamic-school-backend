@@ -32,3 +32,4 @@ jobs:
         with:
           name: halaal-radio-debug-apk
           path: build/outputs/apk/debug/*.apk
+
