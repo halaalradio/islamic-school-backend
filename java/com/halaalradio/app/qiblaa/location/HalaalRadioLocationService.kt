@@ -27,7 +27,6 @@ import android.util.Log
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import androidx.core.content.ContextCompat
-import com.halaalradio.R
 import com.halaalradio.app.prayer.DailyRescheduler
 import java.util.Locale
 import java.util.TimeZone
@@ -213,7 +212,7 @@ class HalaalRadioLocationService : Service() {
 
     private fun createNotification(): Notification {
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setSmallIcon(R.drawable.halaal_radio_logo)
+            .setSmallIcon(android.R.drawable.ic_menu_mylocation)
             .setContentTitle("Halaal Radio FM")
             .setContentText("Bakka jirtan irratti sa'aatii salaataa sirreessaa jira...")
             .setPriority(NotificationCompat.PRIORITY_LOW)
