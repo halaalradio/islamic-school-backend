@@ -40,7 +40,7 @@
 
         <!-- MAIN ACTIVITY -->
         <activity
-            android:name=".screens.MainActivity"
+            android:name="com.halaalradio.app.screens.MainActivity"
             android:exported="true"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|locale|layoutDirection">
             <intent-filter>
@@ -51,34 +51,34 @@
 
         <!-- ONBOARDING ACTIVITY -->
         <activity
-            android:name=".screens.OnboardingScreenActivity"
+            android:name="com.halaalradio.app.screens.OnboardingScreenActivity"
             android:exported="false" />
 
         <!-- ALL RADIO STATIONS -->
         <activity
-            android:name=".all_radio.AllRadioStationsActivity"
+            android:name="com.halaalradio.app.all_radio.AllRadioStationsActivity"
             android:exported="false"
             android:label="All Radio Stations" />
 
         <!-- GPS LOCATION ACTIVITY -->
         <activity
-            android:name=".qiblaa.location.GpsLocationActivity"
+            android:name="com.halaalradio.app.qiblaa.location.GpsLocationActivity"
             android:exported="false" />
 
         <!-- ISLAMIC CALENDAR ACTIVITY -->
         <activity
-            android:name=".kalaalndara_islaamaa.KalaandaraIslaamaaActivity"
+            android:name="com.halaalradio.app.kalaalndara_islaamaa.KalaandaraIslaamaaActivity"
             android:exported="false" />
 
         <!-- MUSHAF -->
         <activity
-            android:name=".quran.ArabicMushafActivity"
+            android:name="com.halaalradio.app.quran.ArabicMushafActivity"
             android:exported="false"
             android:label="Mushaf Arabaa Aslii" />
 
         <!-- TAFSIIRA OROMOO -->
         <activity
-            android:name=".quran.Tafsiira.TafsiiraActivity"
+            android:name="com.halaalradio.app.quran.Tafsiira.TafsiiraActivity"
             android:exported="false"
             android:label="Tafsiira Oromoo" />
 
@@ -90,57 +90,57 @@
 
         <!-- ZAKAT -->
         <activity
-            android:name=".salaata.zakaa.ZakatActivity"
+            android:name="com.halaalradio.app.salaata.zakaa.ZakatActivity"
             android:exported="false" />
 
         <!-- WUDUU -->
         <activity
-            android:name=".salaata.wuduu.WuduActivity"
+            android:name="com.halaalradio.app.salaata.wuduu.WuduActivity"
             android:exported="false" />
 
         <!-- TAHARAH -->
         <activity
-            android:name=".salaata.xahraa.TaharahActivity"
+            android:name="com.halaalradio.app.salaata.xahraa.TaharahActivity"
             android:exported="false" />
 
         <!-- BARNOOTA SALAATAA -->
         <activity
-            android:name=".salaata.hordoffii.BarnootaSalaataa"
+            android:name="com.halaalradio.app.salaata.hordoffii.BarnootaSalaataa"
             android:exported="false" />
 
         <!-- QIBLA -->
         <activity
-            android:name=".qiblaa.QiblaActivity"
+            android:name="com.halaalradio.app.qiblaa.QiblaActivity"
             android:exported="false" />
 
         <!-- ZIKR -->
         <activity
-            android:name=".salaata.zikri.ZikrActivity"
+            android:name="com.halaalradio.app.salaata.zikri.ZikrActivity"
             android:exported="false" />
 
         <!-- ADHAN PLAYER -->
         <activity
-            android:name=".prayer.AdhanPlayerActivity"
+            android:name="com.halaalradio.app.prayer.AdhanPlayerActivity"
             android:exported="false"
             android:showWhenLocked="true"
             android:turnScreenOn="true" />
 
         <!-- GAA'ILA ISLAAMAA -->
         <activity
-            android:name=".marriage.MarriageActivity"
+            android:name="com.halaalradio.app.marriage.MarriageActivity"
             android:exported="false" />
 
         <activity
-            android:name=".marriage.MarriageHusbandActivity"
+            android:name="com.halaalradio.app.marriage.MarriageHusbandActivity"
             android:exported="false" />
 
         <activity
-            android:name=".marriage.MarriageWifeActivity"
+            android:name="com.halaalradio.app.marriage.MarriageWifeActivity"
             android:exported="false" />
 
         <!-- MAHR CALCULATOR -->
         <activity
-            android:name=".marriage.MahrCalculatorActivity"
+            android:name="com.halaalradio.app.marriage.MahrCalculatorActivity"
             android:exported="false" />
 
         <!-- SALAWAATA 20-MINUTE REMINDER RECEIVER -->
@@ -156,7 +156,7 @@
 
         <!-- BACKGROUND LOCATION RECEIVER -->
         <receiver
-            android:name=".qiblaa.location.HalaalRadioLocationReceiver"
+            android:name="com.halaalradio.app.qiblaa.location.HalaalRadioLocationReceiver"
             android:enabled="true"
             android:exported="false">
             <intent-filter>
@@ -168,13 +168,13 @@
 
         <!-- PRAYER ALARM RECEIVER -->
         <receiver
-            android:name=".prayer.PrayerAlarmReceiver"
+            android:name="com.halaalradio.app.prayer.PrayerAlarmReceiver"
             android:enabled="true"
             android:exported="false" />
 
         <!-- DAILY RESCHEDULER -->
         <receiver
-            android:name=".prayer.DailyRescheduler"
+            android:name="com.halaalradio.app.prayer.DailyRescheduler"
             android:enabled="true"
             android:exported="false">
             <intent-filter>
@@ -185,7 +185,7 @@
 
         <!-- BOOT / TIME / ALARM -->
         <receiver
-            android:name=".prayer.BootReceiver"
+            android:name="com.halaalradio.app.prayer.BootReceiver"
             android:enabled="true"
             android:exported="true">
             <intent-filter>
@@ -200,28 +200,28 @@
 
         <!-- ADHAN SERVICE -->
         <service
-            android:name=".prayer.AdhanService"
+            android:name="com.halaalradio.app.prayer.AdhanService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
 
         <!-- RADIO SERVICE -->
         <service
-            android:name=".media.RadioService"
+            android:name="com.halaalradio.app.media.RadioService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
 
         <!-- ALL RADIO STATION PLAYBACK SERVICE -->
         <service
-            android:name=".all_radio.RadioStationPlaybackService"
+            android:name="com.halaalradio.app.all_radio.RadioStationPlaybackService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
 
         <!-- LOCATION SERVICE -->
         <service
-            android:name=".qiblaa.location.HalaalRadioLocationService"
+            android:name="com.halaalradio.app.qiblaa.location.HalaalRadioLocationService"
             android:enabled="true"
             android:exported="false"
             android:foregroundServiceType="location" />
