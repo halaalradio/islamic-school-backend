@@ -21,7 +21,6 @@ import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
-import com.halaalradio.R
 import com.halaalradio.app.media.BloggerNewsHelper
 import com.halaalradio.app.media.BreakingNewsHelper
 
@@ -182,7 +181,7 @@ object NewsSection {
 
         val banner = ImageView(context).apply {
             scaleType = ImageView.ScaleType.CENTER_CROP
-            setImageResource(R.drawable.halaal_media_breaking_logo)
+            setImageResource(android.R.drawable.ic_menu_gallery)
             contentDescription = "Halaal Media News Image"
         }
 
