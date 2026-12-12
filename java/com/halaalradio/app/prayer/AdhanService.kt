@@ -16,7 +16,6 @@ import android.os.Build
 import android.os.IBinder
 import android.os.PowerManager
 import androidx.core.app.NotificationCompat
-import com.halaalradio.R
 import com.halaalradio.app.screens.MainActivity
 
 class AdhanService : Service() {
@@ -355,7 +354,7 @@ class AdhanService : Service() {
         )
 
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setSmallIcon(R.drawable.halaal_radio_logo)
+            .setSmallIcon(android.R.drawable.ic_media_play)
             .setContentTitle(title)
             .setContentText("Halaal Radio FM • $prayerName")
             .setSubText("Adhaan tamsaasaa jira")
