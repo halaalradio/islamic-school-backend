@@ -24,7 +24,6 @@ import android.widget.ImageButton
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
-import com.halaalradio.R
 
 object RadioHeaderSection {
 
@@ -163,7 +162,7 @@ object RadioHeaderSection {
 
             scaleType = ImageView.ScaleType.CENTER_CROP
 
-            setImageResource(R.drawable.live_animation)
+            setImageResource(android.R.drawable.ic_media_play)
 
             contentDescription = "Halaal Radio Live"
         }
