@@ -21,11 +21,9 @@ import android.widget.FrameLayout
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import com.bumptech.glide.Glide
-import com.halaalradio.R
 import com.halaalradio.app.all_radio.AllRadioStationsActivity
 import com.halaalradio.app.kalaalndara_islaamaa.KalaandaraIslaamaaActivity
 import com.halaalradio.app.marriage.MarriageActivity
@@ -665,8 +663,6 @@ class MainActivity : AppCompatActivity() {
             if (latest.imageUrl.isNotBlank()) {
                 Glide.with(this)
                     .load(latest.imageUrl)
-                    .placeholder(R.drawable.header_halaal_radio)
-                    .error(R.drawable.header_halaal_radio)
                     .into(homeScreen.imgHeaderNewsBanner)
             }
         }
